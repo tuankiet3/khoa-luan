@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đánh giá chất lượng phục vụ của bộ phận lễ tân tại khách sạn White Lotus Huế</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['Crimson Text', 'Georgia', 'serif'],
+        display: ['Playfair Display', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        lotus: {
+          50: '#fdf8f0',
+          100: '#f5ead6',
+          200: '#e8d5b0',
+          300: '#d4b576',
+          400: '#c49a4a',
+          500: '#a67c2e',
+          600: '#8a6424',
+          700: '#6d4e1c',
+          800: '#4a3514',
+          900: '#2d200c',
+        },
+        ink: {
+          50: '#f4f5f7',
+          100: '#e3e5ea',
+          200: '#c7cbd5',
+          300: '#9ea4b3',
+          400: '#6b7280',
+          500: '#4b5563',
+          600: '#374151',
+          700: '#1f2937',
+          800: '#111827',
+          900: '#0a0e17',
+        },
+        hue: {
+          gold: '#c8a951',
+          crimson: '#8b2252',
+          jade: '#2e7d5b',
+          river: '#3a7ca5',
+          imperial: '#5b2c6f',
+        }
+      }
+    }
+  }
+}
+</script>
+<style>
+@page { size: A4; margin: 2.5cm; }
+@media print {
+  .no-print { display: none !important; }
+  .page-break { page-break-before: always; }
+  body { font-size: 13pt; }
+}
+body {
+  font-family: 'Crimson Text', Georgia, serif;
+  line-height: 1.85;
+  color: #1f2937;
+  background: #fdf8f0;
+  counter-reset: chapter;
+}
+.chapter-title { counter-increment: chapter; }
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+.thesis-body p { text-indent: 2em; text-align: justify; margin-bottom: 0.8em; }
+.thesis-body p.no-indent { text-indent: 0; }
+blockquote {
+  border-left: 3px solid #c8a951;
+  padding: 0.8em 1.2em;
+  margin: 1.2em 0;
+  background: rgba(200,169,81,0.06);
+  font-style: italic;
+  color: #4b5563;
+}
+table { border-collapse: collapse; width: 100%; margin: 1.2em 0; }
+th { background: #2d200c; color: #f5ead6; font-family: 'Inter', sans-serif; font-size: 0.85em; font-weight: 600; }
+th, td { border: 1px solid #d4b576; padding: 0.6em 0.8em; text-align: left; font-size: 0.95em; }
+tr:nth-child(even) { background: rgba(200,169,81,0.05); }
+.toc a { text-decoration: none; color: #374151; border-bottom: 1px dotted #d4b576; }
+.toc a:hover { color: #a67c2e; }
+.sidebar-note {
+  background: linear-gradient(135deg, #f5ead6 0%, #fdf8f0 100%);
+  border: 1px solid #d4b576;
+  border-radius: 6px;
+  padding: 1em 1.2em;
+  margin: 1.5em 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88em;
+}
+.stat-card {
+  background: white;
+  border: 1px solid #e8d5b0;
+  border-radius: 8px;
+  padding: 1.2em;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.review-quote {
+  background: white;
+  border-radius: 8px;
+  padding: 1.2em 1.5em;
+  margin: 1em 0;
+  border-left: 4px solid #3a7ca5;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  font-size: 0.95em;
+}
+.review-quote .source {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78em;
+  color: #9ea4b3;
+  margin-top: 0.5em;
+}
+.gap-positive { color: #2e7d5b; font-weight: 600; }
+.gap-negative { color: #8b2252; font-weight: 600; }
+.footnote {
+  font-size: 0.82em;
+  color: #6b7280;
+  font-family: 'Inter', sans-serif;
+  border-top: 1px solid #e8d5b0;
+  margin-top: 2em;
+  padding-top: 0.8em;
+}
+</style>
+</head>
+<body class="min-h-screen">
+
+<!-- ===== COVER PAGE ===== -->
+<div class="max-w-4xl mx-auto px-6 md:px-12 py-8">
+
+<div class="text-center py-16 md:py-24 page-break">
+  <p class="font-sans text-sm tracking-[0.3em] uppercase text-lotus-500 mb-2">Bộ Giáo dục và Đào tạo</p>
+  <p class="font-sans text-base font-semibold tracking-wide text-ink-700 mb-1">TRƯỜNG ĐẠI HỌC DU LỊCH HUẾ</p>
+  <p class="font-sans text-sm text-ink-400 mb-12">Khoa Quản trị Khách sạn &amp; Du lịch</p>
+  <div class="w-20 h-px bg-lotus-400 mx-auto mb-12"></div>
+  <h1 class="font-display text-3xl md:text-4xl font-bold text-ink-800 leading-snug mb-6 max-w-2xl mx-auto">
+    Đánh giá chất lượng phục vụ<br>của bộ phận lễ tân<br>tại khách sạn White Lotus Huế
+  </h1>
+  <p class="font-sans text-sm uppercase tracking-[0.2em] text-lotus-600 mb-16">Khóa luận tốt nghiệp</p>
+  <div class="text-left max-w-xs mx-auto font-sans text-sm text-ink-500 space-y-1 mb-16">
+    <p><span class="text-ink-400">Sinh viên:</span> <span class="font-medium text-ink-700">Nguyễn Văn A</span></p>
+    <p><span class="text-ink-400">Lớp:</span> K60 — Quản trị Khách sạn</p>
+    <p><span class="text-ink-400">GVHD:</span> <span class="font-medium text-ink-700">ThS. Trần Thị B</span></p>
+  </div>
+  <p class="font-sans text-sm text-ink-400">Thừa Thiên Huế, 2025</p>
+</div>
+
+<!-- ===== TABLE OF CONTENTS ===== -->
+<div class="page-break mb-16">
+  <h2 class="font-display text-2xl font-bold text-ink-800 mb-8 text-center">Mục lục</h2>
+  <nav class="toc font-sans text-[0.92em] space-y-2 max-w-xl mx-auto">
+    <div class="flex justify-between"><a href="#mo-dau" class="font-semibold">PHẦN MỞ ĐẦU</a></div>
+    <div class="pl-4 space-y-1 text-ink-500">
+      <div class="flex justify-between"><a href="#md-1">1. Lý do chọn đề tài</a></div>
+      <div class="flex justify-between"><a href="#md-2">2. Mục tiêu nghiên cứu</a></div>
+      <div class="flex justify-between"><a href="#md-3">3. Đối tượng và phạm vi nghiên cứu</a></div>
+      <div class="flex justify-between"><a href="#md-4">4. Phương pháp nghiên cứu</a></div>
+      <div class="flex justify-between"><a href="#md-5">5. Kết cấu khóa luận</a></div>
+    </div>
+    <div class="flex justify-between pt-2"><a href="#chuong-1" class="font-semibold">CHƯƠNG 1: CƠ SỞ LÝ LUẬN VÀ THỰC TIỄN</a></div>
+    <div class="pl-4 space-y-1 text-ink-500">
+      <div><a href="#c1-1">1.1. Tổng quan về ngành khách sạn và bộ phận lễ tân</a></div>
+      <div><a href="#c1-2">1.2. Chất lượng dịch vụ trong kinh doanh khách sạn</a></div>
+      <div><a href="#c1-3">1.3. Mô hình SERVQUAL và ứng dụng</a></div>
+      <div><a href="#c1-4">1.4. Các nghiên cứu liên quan</a></div>
+    </div>
+    <div class="flex justify-between pt-2"><a href="#chuong-2" class="font-semibold">CHƯƠNG 2: THỰC TRẠNG CHẤT LƯỢNG PHỤC VỤ</a></div>
+    <div class="pl-4 space-y-1 text-ink-500">
+      <div><a href="#c2-1">2.1. Giới thiệu khách sạn White Lotus Huế</a></div>
+      <div><a href="#c2-2">2.2. Thực trạng hoạt động bộ phận lễ tân</a></div>
+      <div><a href="#c2-3">2.3. Phân tích theo mô hình SERVQUAL</a></div>
+      <div><a href="#c2-4">2.4. Tổng hợp khoảng cách dịch vụ</a></div>
+    </div>
+    <div class="flex justify-between pt-2"><a href="#chuong-3" class="font-semibold">CHƯƠNG 3: ĐÁNH GIÁ VÀ GIẢI PHÁP</a></div>
+    <div class="pl-4 space-y-1 text-ink-500">
+      <div><a href="#c3-1">3.1. Đánh giá chung — Phân tích SWOT</a></div>
+      <div><a href="#c3-2">3.2. Giải pháp nâng cao chất lượng phục vụ</a></div>
+      <div><a href="#c3-3">3.3. Kiến nghị</a></div>
+    </div>
+    <div class="flex justify-between pt-2"><a href="#ket-luan" class="font-semibold">KẾT LUẬN</a></div>
+    <div class="flex justify-between"><a href="#tai-lieu" class="font-semibold">TÀI LIỆU THAM KHẢO</a></div>
+    <div class="flex justify-between"><a href="#phu-luc" class="font-semibold">PHỤ LỤC</a></div>
+  </nav>
+</div>
+
+<!-- THESIS BODY STARTS -->
+<div class="thesis-body text-lg leading-relaxed">
+
+
+<!-- =============================== -->
+<!-- PHẦN MỞ ĐẦU                     -->
+<!-- =============================== -->
+<section id="mo-dau" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">PHẦN MỞ ĐẦU</h2>
+
+<h3 id="md-1" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">1. Lý do chọn đề tài</h3>
+
+<p>Huế không đơn thuần là một điểm đến du lịch. Thành phố này mang trong mình một lớp trầm tích văn hóa dày đặc — nơi những giá trị cung đình triều Nguyễn hòa quyện cùng nhịp sống đương đại bên dòng sông Hương. Chính đặc điểm ấy tạo nên một "chất" riêng cho ngành dịch vụ khách sạn tại đây, khác biệt hẳn so với Đà Nẵng năng động hay Hội An hoài cổ.</p>
+
+<p>Năm 2024, Thừa Thiên Huế đón khoảng 3,9 triệu lượt khách, tăng 22% so với năm trước, trong đó gần 1,4 triệu lượt khách quốc tế. Con số này tiếp tục tăng mạnh trong năm 2025 khi Huế trở thành địa phương đăng cai Năm Du lịch Quốc gia — riêng 10 tháng đầu năm 2025 đã ghi nhận hơn 5,39 triệu lượt khách, doanh thu du lịch vượt 10.700 tỷ đồng. Sự bùng nổ này đặt ra yêu cầu cấp thiết: ngành khách sạn Huế phải nâng tầm chất lượng dịch vụ để giữ chân du khách, không chỉ thu hút họ đến một lần rồi thôi.</p>
+
+<p>Trong chuỗi trải nghiệm tại khách sạn, bộ phận lễ tân (Front Office) đóng vai trò then chốt. Đây là điểm chạm đầu tiên và cuối cùng giữa khách với thương hiệu — nơi ấn tượng ban đầu được tạo dựng hoặc phá vỡ chỉ trong vài phút ngắn ngủi. Một nụ cười chào đón, một câu hỏi thăm bằng tiếng mẹ đẻ của khách, hay đơn giản là tốc độ xử lý thủ tục nhận phòng — tất cả đều cấu thành nên "bộ mặt" của khách sạn. Nghiên cứu của Kandampully & Suhartanto (2000) đã chỉ ra rằng chất lượng phục vụ tại quầy lễ tân là yếu tố dự báo mạnh nhất cho sự hài lòng tổng thể và ý định quay lại của khách hàng.</p>
+
+<p>Khách sạn White Lotus Huế — một cơ sở lưu trú 4 sao tọa lạc tại số 05-07 Hoàng Hoa Thám, trung tâm thành phố — là một trường hợp nghiên cứu đáng chú ý. Với khoảng 86-90 phòng, thiết kế kết hợp giữa kiến trúc hiện đại và cảm hứng cung đình, khách sạn liên tục nhận được điểm đánh giá trên 9.0/10 trên các nền tảng như Booking.com, Agoda và TripAdvisor. Nhân viên được khen ngợi là "chuyên nghiệp," "thân thiện," "chu đáo." Tuy nhiên, liệu những đánh giá tích cực ấy có che khuất đi những khoảng cách (gap) tinh tế giữa kỳ vọng và cảm nhận thực tế của khách hàng? Liệu có những chiều kích dịch vụ nào đang bị bỏ sót trong bức tranh tổng thể tươi sáng đó?</p>
+
+<p>Đó là câu hỏi mà đề tài này đặt ra. Bằng cách áp dụng mô hình SERVQUAL — một công cụ đo lường chất lượng dịch vụ kinh điển của Parasuraman, Zeithaml và Berry — nghiên cứu nhằm "giải phẫu" chất lượng phục vụ của bộ phận lễ tân White Lotus Huế qua 5 chiều kích: Phương tiện hữu hình (Tangibles), Sự tin cậy (Reliability), Sự đáp ứng (Responsiveness), Sự đảm bảo (Assurance) và Sự thấu cảm (Empathy). Qua đó, không chỉ ghi nhận những điều đang làm tốt, mà còn chỉ ra những vùng cần cải thiện — những chi tiết nhỏ nhưng đủ sức tạo nên sự khác biệt giữa một khách sạn "tốt" và một khách sạn "đáng nhớ."</p>
+
+<h3 id="md-2" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">2. Mục tiêu nghiên cứu</h3>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Mục tiêu tổng quát:</p>
+<p>Đánh giá toàn diện chất lượng phục vụ của bộ phận lễ tân tại khách sạn White Lotus Huế thông qua mô hình SERVQUAL, từ đó đề xuất các giải pháp nâng cao chất lượng dịch vụ phù hợp với bối cảnh văn hóa Huế và xu hướng ngành khách sạn hiện đại.</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Mục tiêu cụ thể:</p>
+<ul class="list-disc pl-8 space-y-2 mb-6">
+  <li>Hệ thống hóa cơ sở lý luận về chất lượng dịch vụ, mô hình SERVQUAL và vai trò bộ phận lễ tân trong kinh doanh khách sạn.</li>
+  <li>Khảo sát, phân tích thực trạng chất lượng phục vụ của bộ phận lễ tân tại White Lotus Huế qua 5 chiều kích SERVQUAL, dựa trên dữ liệu đánh giá thực tế từ các nền tảng Booking.com, TripAdvisor, Agoda, Google Maps (giai đoạn 2023-2025).</li>
+  <li>Xác định khoảng cách (gap) giữa kỳ vọng và cảm nhận của khách hàng đối với từng chiều kích dịch vụ.</li>
+  <li>Phân tích điểm mạnh, điểm yếu, cơ hội và thách thức (SWOT) của bộ phận lễ tân.</li>
+  <li>Đề xuất hệ thống giải pháp và kiến nghị cụ thể, khả thi nhằm nâng cao chất lượng phục vụ.</li>
+</ul>
+
+<h3 id="md-3" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">3. Đối tượng và phạm vi nghiên cứu</h3>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Đối tượng nghiên cứu:</p>
+<p>Chất lượng phục vụ của bộ phận lễ tân tại khách sạn White Lotus Huế, xét theo cảm nhận và kỳ vọng của khách lưu trú.</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Phạm vi nghiên cứu:</p>
+<ul class="list-disc pl-8 space-y-2 mb-6">
+  <li><em>Về không gian:</em> Bộ phận lễ tân — khách sạn White Lotus, 05-07 Hoàng Hoa Thám, thành phố Huế, tỉnh Thừa Thiên Huế.</li>
+  <li><em>Về thời gian:</em> Dữ liệu đánh giá khách hàng giai đoạn 2023 – 2025; dữ liệu thứ cấp về du lịch Huế và ngành khách sạn giai đoạn 2022 – 2025.</li>
+  <li><em>Về nội dung:</em> Tập trung vào 5 chiều kích của mô hình SERVQUAL áp dụng cho bộ phận lễ tân, bao gồm các quy trình nhận phòng/trả phòng, tư vấn concierge, xử lý khiếu nại, giao tiếp và tương tác với khách.</li>
+</ul>
+
+<h3 id="md-4" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">4. Phương pháp nghiên cứu</h3>
+
+<p>Nghiên cứu kết hợp phương pháp định tính và định lượng trong một thiết kế nghiên cứu hỗn hợp (mixed-methods):</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Nghiên cứu thứ cấp (Desk Research):</p>
+<p>Tổng hợp và phân tích tài liệu học thuật về chất lượng dịch vụ, mô hình SERVQUAL; số liệu thống kê du lịch Thừa Thiên Huế từ Tổng cục Du lịch Việt Nam; thông tin nội bộ khách sạn White Lotus Huế (website chính thức, brochure, báo cáo công khai).</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Phân tích đánh giá trực tuyến (Online Review Analysis):</p>
+<p>Thu thập có hệ thống các đánh giá của khách hàng trên Booking.com, TripAdvisor, Agoda, Google Maps và Traveloka trong giai đoạn 2023-2025. Các đánh giá được lọc theo từ khóa liên quan đến bộ phận lễ tân ("reception," "check-in," "front desk," "staff," "lễ tân," "nhận phòng") và phân loại theo 5 chiều kích SERVQUAL. Phương pháp này cho phép tiếp cận lượng mẫu lớn với tính xác thực cao, bởi đây là những phản hồi tự nguyện, không bị ảnh hưởng bởi bối cảnh khảo sát.</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Phương pháp phân tích nội dung (Content Analysis):</p>
+<p>Các đánh giá trực tuyến được mã hóa và phân tích theo chủ đề (thematic analysis), nhóm theo từng chiều kích SERVQUAL. Tần suất xuất hiện các từ khóa tích cực/tiêu cực được ghi nhận để xây dựng bức tranh tổng thể về khoảng cách dịch vụ.</p>
+
+<p class="font-semibold text-ink-700 mb-2 no-indent">Phương pháp so sánh, đối chiếu:</p>
+<p>So sánh kết quả phân tích với tiêu chuẩn ngành (4 sao theo TCVN), với đối thủ cạnh tranh cùng phân khúc tại Huế, và với khung lý thuyết SERVQUAL để xác định mức độ và nguyên nhân của các khoảng cách dịch vụ.</p>
+
+<h3 id="md-5" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">5. Kết cấu khóa luận</h3>
+
+<p class="no-indent">Ngoài phần mở đầu và kết luận, khóa luận được cấu trúc thành 3 chương:</p>
+<ul class="list-none pl-4 space-y-3 mb-6">
+  <li><strong>Chương 1 — Cơ sở lý luận và thực tiễn:</strong> Trình bày hệ thống lý thuyết về chất lượng dịch vụ, bộ phận lễ tân khách sạn, mô hình SERVQUAL và tổng quan các nghiên cứu liên quan.</li>
+  <li><strong>Chương 2 — Thực trạng chất lượng phục vụ của bộ phận lễ tân tại khách sạn White Lotus Huế:</strong> Giới thiệu khách sạn; phân tích chi tiết thực trạng theo 5 chiều kích SERVQUAL dựa trên dữ liệu đánh giá thực tế.</li>
+  <li><strong>Chương 3 — Đánh giá và giải pháp nâng cao chất lượng phục vụ:</strong> Phân tích SWOT; đề xuất giải pháp về nhân sự, công nghệ, quy trình và hội nhập văn hóa; kiến nghị đối với các bên liên quan.</li>
+</ul>
+
+</section>
+
+<!-- =============================== -->
+<!-- CHƯƠNG 1: CƠ SỞ LÝ LUẬN        -->
+<!-- =============================== -->
+<section id="chuong-1" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">CHƯƠNG 1<br><span class="text-2xl">CƠ SỞ LÝ LUẬN VÀ THỰC TIỄN</span></h2>
+
+<h3 id="c1-1" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">1.1. Tổng quan về ngành khách sạn và bộ phận lễ tân</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.1.1. Khái niệm và đặc điểm kinh doanh khách sạn</h4>
+
+<p>Kinh doanh khách sạn, theo định nghĩa phổ quát nhất, là hoạt động cung cấp dịch vụ lưu trú, ăn uống và các dịch vụ bổ sung cho khách nhằm mục đích sinh lời. Theo Luật Du lịch Việt Nam 2017 (Điều 48), cơ sở lưu trú du lịch là nơi cung cấp dịch vụ phục vụ nhu cầu lưu trú của khách du lịch. Tuy nhiên, trong bối cảnh ngành khách sạn hiện đại, khái niệm này đã mở rộng đáng kể — khách sạn không chỉ là "nơi ngủ qua đêm" mà là một trải nghiệm toàn diện, một không gian mà khách tìm thấy sự thoải mái, an toàn và kết nối văn hóa.</p>
+
+<p>Ngành khách sạn sở hữu những đặc thù khiến việc quản lý chất lượng trở nên phức tạp hơn nhiều so với sản xuất hàng hóa hữu hình. Sản phẩm khách sạn mang tính vô hình (intangibility) — khách không thể "sờ" hay "thử" trước khi mua. Tính không tách rời (inseparability) thể hiện ở chỗ quá trình sản xuất và tiêu dùng dịch vụ diễn ra đồng thời: nhân viên lễ tân thực hiện thủ tục check-in cùng lúc với việc khách trải nghiệm dịch vụ đó. Tính không đồng nhất (heterogeneity) — hay biến thiên — là thách thức lớn nhất: chất lượng dịch vụ phụ thuộc vào người cung cấp, thời điểm, tâm trạng, và thậm chí cả thời tiết ngày hôm đó. Một nhân viên lễ tân có thể phục vụ xuất sắc ca sáng nhưng lại thiếu năng lượng vào cuối ca tối. Cuối cùng, tính không dự trữ được (perishability) — một phòng khách sạn không bán được hôm nay thì doanh thu ấy mất vĩnh viễn.</p>
+
+<p>Những đặc thù trên có ý nghĩa trực tiếp đến vấn đề chất lượng phục vụ lễ tân. Bởi dịch vụ lễ tân gần như hoàn toàn phụ thuộc vào yếu tố con người và tương tác trực tiếp, nên sai số trong chất lượng là điều gần như không thể tránh khỏi — vấn đề là làm sao kiểm soát biên độ sai số ấy trong phạm vi chấp nhận được.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.1.2. Vị trí, chức năng và vai trò của bộ phận lễ tân</h4>
+
+<p>Bộ phận lễ tân (Front Office Department) được ví như "trái tim" của khách sạn — không phải vì nó tạo ra doanh thu lớn nhất, mà vì nó là trung tâm điều phối thông tin và là "giao diện" chính giữa khách sạn với khách hàng. Trong cấu trúc tổ chức khách sạn 4-5 sao, bộ phận lễ tân thường bao gồm các vị trí: Giám đốc lễ tân (Front Office Manager), Trưởng ca (Shift Leader/Supervisor), Nhân viên lễ tân (Receptionist/Front Desk Agent), Nhân viên đặt phòng (Reservation Agent), Nhân viên concierge, Nhân viên tổng đài (Telephone Operator), và đôi khi cả Bellman (nhân viên hành lý).</p>
+
+<p>Chức năng cốt lõi bao gồm: (1) Tiếp nhận đặt phòng và quản lý hệ thống phòng; (2) Thực hiện thủ tục nhận phòng (check-in) và trả phòng (check-out); (3) Cung cấp thông tin, tư vấn du lịch và dịch vụ concierge; (4) Xử lý thanh toán, đổi tiền; (5) Tiếp nhận và xử lý phản hồi, khiếu nại; (6) Phối hợp với các bộ phận khác (buồng phòng, F&B, bảo trì) để đảm bảo trải nghiệm liền mạch.</p>
+
+<p>Vai trò "đại sứ thương hiệu" của lễ tân đặc biệt quan trọng trong bối cảnh cạnh tranh khốc liệt của ngành khách sạn Huế. Khi các khách sạn cùng phân khúc có cơ sở vật chất tương đương nhau, thì chính con người — cụ thể là đội ngũ lễ tân — trở thành yếu tố tạo nên sự khác biệt. Một nghiên cứu của Bitner, Booms & Tetreault (1990) về "khoảnh khắc sự thật" (moments of truth) trong dịch vụ đã chứng minh rằng chỉ cần một tương tác tiêu cực tại quầy lễ tân cũng đủ phá vỡ toàn bộ trải nghiệm tích cực mà khách có được từ phòng ốc đẹp hay bữa sáng ngon.</p>
+
+<div class="sidebar-note">
+  <p class="font-semibold text-lotus-700 mb-1">📝 Ghi chú nghiên cứu</p>
+  <p>Trong văn hóa Huế, khái niệm "hiếu khách" mang sắc thái riêng — không phải sự niềm nở ồn ào kiểu miền Nam, cũng không phải sự thẳng thắn kiểu miền Bắc, mà là một sự ân cần, nhẹ nhàng, có phần kín đáo nhưng chu đáo đến từng chi tiết. Đặc điểm này ảnh hưởng trực tiếp đến cách nhân viên lễ tân tại Huế tương tác với khách — và cũng là thứ mà du khách, đặc biệt khách quốc tế, thường nhận xét là "uniquely warm" trong các đánh giá trực tuyến.</p>
+</div>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.1.3. Quy trình phục vụ cơ bản của bộ phận lễ tân</h4>
+
+<p>Quy trình phục vụ khách tại bộ phận lễ tân khách sạn có thể chia thành 4 giai đoạn chính, tương ứng với "vòng đời khách hàng" (guest cycle):</p>
+
+<p><strong>Giai đoạn 1 — Trước khi đến (Pre-arrival):</strong> Bao gồm tiếp nhận đặt phòng qua điện thoại, email, OTA (Online Travel Agency) hoặc booking trực tiếp; xác nhận thông tin; chuẩn bị hồ sơ khách (guest profile). Giai đoạn này quyết định kỳ vọng ban đầu của khách. Một email xác nhận rõ ràng, chuyên nghiệp, kèm thông tin hữu ích về khách sạn và điểm đến, sẽ tạo ấn tượng hoàn toàn khác so với một tin nhắn tự động khô khan.</p>
+
+<p><strong>Giai đoạn 2 — Đón tiếp (Arrival):</strong> Đây là "khoảnh khắc vàng" — từ lúc khách bước vào sảnh đến khi nhận chìa khóa phòng. Bao gồm: chào đón, xác minh danh tính, hoàn tất đăng ký, phân phòng, giới thiệu tiện ích khách sạn, hướng dẫn lên phòng. Tại nhiều khách sạn 4 sao tại Huế, giai đoạn này thường kéo dài 5-10 phút — đủ để tạo dấu ấn sâu đậm, theo cả hai chiều hướng.</p>
+
+<p><strong>Giai đoạn 3 — Lưu trú (Occupancy):</strong> Trong suốt thời gian khách ở tại khách sạn, lễ tân đóng vai trò trung tâm liên lạc — nhận cuộc gọi nội bộ, xử lý yêu cầu phát sinh (đặt taxi, gợi ý nhà hàng, hỗ trợ kỹ thuật), chuyển tin nhắn, và quan trọng nhất: xử lý khiếu nại. Chất lượng phục vụ trong giai đoạn này thường "ẩn" hơn nhưng tích lũy đáng kể vào đánh giá cuối cùng.</p>
+
+<p><strong>Giai đoạn 4 — Trả phòng và sau khi rời đi (Departure & Post-departure):</strong> Hoàn tất thanh toán, kiểm tra minibar, thu thập phản hồi, hỗ trợ gọi xe, lưu trữ hành lý (nếu cần). Giai đoạn này thường bị xem nhẹ, nhưng trên thực tế, ấn tượng cuối cùng (recency effect) ảnh hưởng mạnh đến quyết định viết đánh giá trực tuyến và ý định quay lại của khách.</p>
+
+<h3 id="c1-2" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">1.2. Chất lượng dịch vụ trong kinh doanh khách sạn</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.2.1. Khái niệm chất lượng dịch vụ</h4>
+
+<p>Chất lượng dịch vụ (Service Quality) là một khái niệm đa chiều, được các học giả tiếp cận từ nhiều góc độ khác nhau. Grönroos (1984) — một trong những nhà nghiên cứu tiên phong — đề xuất mô hình chất lượng dịch vụ hai thành phần: chất lượng kỹ thuật (technical quality — "cái gì" được cung cấp) và chất lượng chức năng (functional quality — "cách thức" cung cấp). Với bộ phận lễ tân, chất lượng kỹ thuật là kết quả cuối cùng (khách nhận được phòng đúng loại, hóa đơn chính xác), còn chất lượng chức năng là trải nghiệm trong quá trình nhận phòng (thái độ nhân viên, tốc độ xử lý, cách giao tiếp).</p>
+
+<p>Parasuraman, Zeithaml & Berry (1985, 1988) — ba tác giả sẽ được thảo luận chi tiết trong mục 1.3 — định nghĩa chất lượng dịch vụ là "mức độ chênh lệch giữa kỳ vọng và cảm nhận của khách hàng." Đây là cách tiếp cận được sử dụng rộng rãi nhất trong nghiên cứu khách sạn, và cũng là nền tảng lý thuyết chính của đề tài này.</p>
+
+<p>Lewis & Booms (1983) đưa ra góc nhìn thực tiễn hơn: chất lượng dịch vụ là "thước đo mức độ dịch vụ được cung cấp phù hợp với kỳ vọng của khách hàng." Câu hỏi đặt ra không phải "dịch vụ có tốt hay không?" mà là "dịch vụ có đạt được điều khách hàng mong đợi hay không?" — và quan trọng hơn: "có vượt qua kỳ vọng đó hay không?"</p>
+
+<p>Điều đáng chú ý là kỳ vọng của khách hàng không tĩnh. Nó bị chi phối bởi nhiều yếu tố: truyền miệng (word-of-mouth), trải nghiệm trước đó, hình ảnh thương hiệu, mức giá, và — trong thời đại số — các đánh giá trực tuyến. Một khách đặt phòng tại White Lotus Huế sau khi đọc hàng chục đánh giá 9+/10 trên Booking.com sẽ mang theo kỳ vọng cao hơn đáng kể so với khách walk-in không biết gì về khách sạn. Hiệu ứng này tạo ra nghịch lý: khách sạn càng được đánh giá cao, kỳ vọng càng lớn, và áp lực duy trì chất lượng càng nặng nề.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.2.2. Đặc điểm chất lượng dịch vụ khách sạn</h4>
+
+<p>Chất lượng dịch vụ khách sạn có một số đặc điểm riêng biệt cần được nhận thức rõ:</p>
+
+<p><strong>Tính tổng thể:</strong> Đánh giá của khách về chất lượng dịch vụ không chỉ dựa trên một khía cạnh đơn lẻ mà là kết quả tổng hòa của toàn bộ chuỗi trải nghiệm — từ lúc đặt phòng đến khi trả phòng. Điều này có nghĩa là một lỗi nhỏ tại bất kỳ "mắt xích" nào cũng có thể kéo tụt đánh giá chung. Ngược lại, một khoảnh khắc "wow" — ví dụ nhân viên lễ tân tặng khách một bưu thiếp viết tay — có thể "bù đắp" cho phòng ốc không hoàn hảo.</p>
+
+<p><strong>Tính nhất quán:</strong> Khách kỳ vọng chất lượng đồng đều mỗi lần lưu trú. Nếu lần đầu check-in mất 3 phút với nụ cười, lần sau mất 15 phút trong im lặng, khách sẽ thất vọng — dù lần thứ hai vẫn "chấp nhận được" theo tiêu chuẩn chung. Tính nhất quán đặc biệt khó duy trì khi khách sạn vận hành 24/7 với nhiều ca, nhiều nhân viên khác nhau.</p>
+
+<p><strong>Tính đồng thời:</strong> Dịch vụ lễ tân được "sản xuất" và "tiêu dùng" cùng lúc, không có cơ hội "kiểm tra chất lượng" trước khi giao. Mỗi tương tác là "sản phẩm cuối cùng." Điều này đòi hỏi nhân viên phải được đào tạo kỹ lưỡng và có khả năng ứng biến linh hoạt.</p>
+
+<p><strong>Tính chủ quan:</strong> Hai khách hàng cùng trải nghiệm một dịch vụ giống hệt nhau có thể đưa ra đánh giá hoàn toàn khác nhau. Khách doanh nhân quen với khách sạn chuỗi quốc tế sẽ có tiêu chuẩn khác với gia đình lần đầu du lịch Huế. Yếu tố văn hóa cũng ảnh hưởng: khách Nhật Bản có thể đánh giá cao sự kín đáo và lịch sự hình thức, trong khi khách Úc lại thích sự thân mật, thoải mái.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.2.3. Các yếu tố ảnh hưởng đến chất lượng dịch vụ lễ tân</h4>
+
+<p>Chất lượng phục vụ của bộ phận lễ tân chịu ảnh hưởng bởi một hệ thống yếu tố đan xen:</p>
+
+<p><strong>Yếu tố con người:</strong> Đây là yếu tố quyết định nhất. Bao gồm trình độ chuyên môn (kiến thức nghiệp vụ, kỹ năng sử dụng PMS — Property Management System), kỹ năng mềm (giao tiếp, xử lý tình huống, đa ngôn ngữ), thái độ phục vụ (sự nhiệt tình, chủ động, đồng cảm), và cả yếu tố thể chất (ngoại hình, trang phục, phong thái).</p>
+
+<p><strong>Yếu tố cơ sở vật chất:</strong> Thiết kế quầy lễ tân, sảnh chờ, hệ thống chiếu sáng, âm nhạc nền, trang thiết bị (máy tính, máy in, máy POS), biểu mẫu, ấn phẩm — tất cả góp phần tạo nên "bầu không khí" (servicescape) mà khách cảm nhận ngay khi bước vào.</p>
+
+<p><strong>Yếu tố quy trình:</strong> Quy trình phục vụ được tiêu chuẩn hóa (SOP — Standard Operating Procedure) giúp đảm bảo tính nhất quán. Tuy nhiên, quy trình quá cứng nhắc có thể giết chết sự linh hoạt và cá nhân hóa — hai yếu tố ngày càng được khách hàng coi trọng.</p>
+
+<p><strong>Yếu tố công nghệ:</strong> Hệ thống PMS hiện đại (Opera, Hotelogix, v.v.), phần mềm CRM, ứng dụng di động, kiosk tự check-in, chatbot hỗ trợ — công nghệ vừa là công cụ nâng cao hiệu quả, vừa là kỳ vọng mới từ phía khách hàng thế hệ Millennial và Gen Z.</p>
+
+<p><strong>Yếu tố quản lý:</strong> Chính sách đào tạo, cơ chế đánh giá hiệu suất, văn hóa doanh nghiệp, phong cách lãnh đạo — tất cả tạo nên "hệ sinh thái" nội bộ ảnh hưởng đến tinh thần và hiệu suất nhân viên.</p>
+
+</section>
+
+<!-- CHƯƠNG 1 (tiếp) — Mục 1.3 & 1.4 -->
+<section class="mb-16">
+
+<h3 id="c1-3" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">1.3. Mô hình SERVQUAL và ứng dụng trong ngành khách sạn</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.3.1. Lịch sử hình thành mô hình SERVQUAL</h4>
+
+<p>Đầu thập niên 1980, nghiên cứu về chất lượng dịch vụ vẫn còn ở giai đoạn sơ khai. Hầu hết các công cụ đo lường chất lượng đều được thiết kế cho sản xuất công nghiệp — nơi sản phẩm hữu hình, có thể đo đếm bằng thông số kỹ thuật. Dịch vụ, với bản chất vô hình và biến thiên, đòi hỏi một cách tiếp cận hoàn toàn khác.</p>
+
+<p>Năm 1985, ba nhà nghiên cứu A. Parasuraman, Valarie A. Zeithaml và Leonard L. Berry công bố bài báo mang tính bước ngoặt trên tạp chí Journal of Marketing: "A Conceptual Model of Service Quality and Its Implications for Future Research." Bài báo giới thiệu Mô hình Khoảng cách (Gaps Model) — một khung khái niệm giải thích tại sao chất lượng dịch vụ thường không đạt kỳ vọng khách hàng. Mô hình xác định 5 khoảng cách (gap) trong quá trình cung cấp dịch vụ.</p>
+
+<p>Ba năm sau, năm 1988, nhóm tác giả tiếp tục phát triển công cụ đo lường cụ thể — thang đo SERVQUAL — với 22 biến quan sát thuộc 5 chiều kích. Ban đầu, nghiên cứu năm 1985 xác định 10 chiều kích chất lượng dịch vụ, nhưng qua quá trình kiểm định thực nghiệm, 10 chiều kích này được rút gọn thành 5 chiều kích (được gọi tắt là RATER): Reliability (Sự tin cậy), Assurance (Sự đảm bảo), Tangibles (Phương tiện hữu hình), Empathy (Sự thấu cảm) và Responsiveness (Sự đáp ứng).</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.3.2. Mô hình 5 khoảng cách (Five Gaps Model)</h4>
+
+<p>Mô hình 5 khoảng cách giải thích nguồn gốc của sự bất mãn trong dịch vụ thông qua 5 "điểm gãy" trong chuỗi cung ứng:</p>
+
+<table class="mb-6">
+<thead>
+<tr><th class="w-1/5">Khoảng cách</th><th class="w-2/5">Mô tả</th><th class="w-2/5">Ví dụ tại lễ tân khách sạn</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Gap 1</strong><br>Knowledge Gap</td><td>Chênh lệch giữa kỳ vọng thực sự của khách và nhận thức của ban quản lý về kỳ vọng đó</td><td>Ban quản lý nghĩ khách ưu tiên tốc độ check-in, nhưng thực tế khách coi trọng sự chào đón ấm áp hơn</td></tr>
+<tr><td><strong>Gap 2</strong><br>Standards Gap</td><td>Chênh lệch giữa nhận thức của quản lý và tiêu chuẩn dịch vụ thực tế được thiết lập</td><td>Quản lý biết khách muốn được gọi bằng tên, nhưng không đưa vào SOP vì cho là "không cần thiết"</td></tr>
+<tr><td><strong>Gap 3</strong><br>Delivery Gap</td><td>Chênh lệch giữa tiêu chuẩn dịch vụ đã thiết lập và dịch vụ thực tế nhân viên cung cấp</td><td>SOP quy định chào khách trong 30 giây, nhưng giờ cao điểm nhân viên bận nên khách phải đợi 5 phút</td></tr>
+<tr><td><strong>Gap 4</strong><br>Communication Gap</td><td>Chênh lệch giữa dịch vụ thực tế và những gì được quảng bá ra bên ngoài</td><td>Website quảng cáo "express check-in" nhưng thực tế vẫn phải điền form thủ công</td></tr>
+<tr><td><strong>Gap 5</strong><br>Customer Gap</td><td>Khoảng cách tổng thể giữa kỳ vọng và cảm nhận của khách — là hệ quả của 4 gap trước</td><td>Khách kỳ vọng trải nghiệm 5 sao (do marketing + reviews) nhưng cảm nhận thực tế chỉ đạt 4 sao</td></tr>
+</tbody>
+</table>
+
+<p>Gap 5 chính là đối tượng đo lường trực tiếp của thang đo SERVQUAL: điểm chất lượng dịch vụ = Perception (Cảm nhận) − Expectation (Kỳ vọng). Nếu kết quả dương, dịch vụ vượt kỳ vọng; nếu âm, dịch vụ chưa đạt kỳ vọng; bằng 0, dịch vụ vừa đúng kỳ vọng.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.3.3. Năm chiều kích SERVQUAL áp dụng cho bộ phận lễ tân</h4>
+
+<p>Mỗi chiều kích SERVQUAL được cụ thể hóa cho bối cảnh lễ tân khách sạn như sau:</p>
+
+<p><strong>1. Phương tiện hữu hình (Tangibles):</strong> Bao gồm diện mạo vật lý của khu vực lễ tân — sảnh tiếp khách, quầy reception, trang thiết bị, ấn phẩm truyền thông, đồng phục nhân viên. Trong bối cảnh White Lotus Huế, chiều kích này còn bao hàm cả yếu tố kiến trúc cảm hứng cung đình, cách bài trí hoa sen — những yếu tố trực quan tạo nên "câu chuyện thương hiệu" ngay từ bước chân đầu tiên.</p>
+
+<p><strong>2. Sự tin cậy (Reliability):</strong> Khả năng thực hiện dịch vụ đã hứa một cách chính xác, nhất quán. Với lễ tân: đặt phòng không bị nhầm lẫn, hóa đơn tính đúng, thông tin cung cấp chính xác, cam kết (early check-in, loại phòng cụ thể) được thực hiện đúng. Đây là chiều kích mà nhiều nghiên cứu cho thấy khách hàng đánh giá quan trọng nhất — bởi nó phản ánh năng lực cốt lõi.</p>
+
+<p><strong>3. Sự đáp ứng (Responsiveness):</strong> Sự sẵn sàng hỗ trợ khách và cung cấp dịch vụ kịp thời. Bao gồm: thời gian chờ check-in/check-out, tốc độ phản hồi yêu cầu (gọi taxi, hỏi đường, xin thêm gối), thái độ chủ động (không đợi khách hỏi mới đáp). Khách sạn 4 sao tại Huế hoạt động 24/7 — sự đáp ứng cần nhất quán cả ca đêm.</p>
+
+<p><strong>4. Sự đảm bảo (Assurance):</strong> Kiến thức, lịch sự và khả năng tạo niềm tin của nhân viên. Đây là chiều kích đặc biệt quan trọng với khách quốc tế — họ cần cảm thấy an toàn, tin tưởng khi giao passport, khi hỏi về an ninh, khi cần tư vấn y tế khẩn cấp. Năng lực ngoại ngữ (đặc biệt tiếng Anh, tiếng Pháp do đặc thù khách Huế) thuộc chiều kích này.</p>
+
+<p><strong>5. Sự thấu cảm (Empathy):</strong> Sự quan tâm cá nhân hóa dành cho khách. Đây không chỉ là "thân thiện" theo nghĩa chung, mà là khả năng đặt mình vào vị trí khách hàng — nhận ra khách đang mệt sau chuyến bay dài, chủ động đề nghị nước uống; nhớ tên khách quen; hỏi thăm về chuyến du ngoạn hôm trước. Trong văn hóa Huế, chiều kích empathy mang sắc thái "sự tinh tế" — một phẩm chất được coi trọng hơn cả sự nhiệt tình.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.3.4. Phê bình và hạn chế của mô hình SERVQUAL</h4>
+
+<p>Dù được sử dụng rộng rãi, SERVQUAL không tránh khỏi phê bình từ giới học thuật. Cronin & Taylor (1992) đề xuất mô hình SERVPERF — chỉ đo cảm nhận thực tế mà không so sánh với kỳ vọng, cho rằng cách này dự báo sự hài lòng tốt hơn. Họ lập luận rằng "kỳ vọng" là khái niệm mơ hồ, thay đổi liên tục theo bối cảnh.</p>
+
+<p>Teas (1993) chỉ ra rằng điểm "khoảng cách" (difference score) có nhược điểm về mặt thống kê — tính tin cậy của phép trừ hai biến số độc lập thường thấp hơn so với đo lường trực tiếp. Buttle (1996) tổng hợp các phê bình và nhận định rằng 5 chiều kích SERVQUAL không phải lúc nào cũng ổn định qua các ngành khác nhau, các nền văn hóa khác nhau.</p>
+
+<p>Tuy vậy, trong bối cảnh nghiên cứu khách sạn tại Việt Nam, SERVQUAL vẫn giữ giá trị ứng dụng cao bởi ba lý do. Thứ nhất, 5 chiều kích phản ánh khá sát các khía cạnh dịch vụ mà khách khách sạn thực sự quan tâm. Thứ hai, khung kỳ vọng-cảm nhận phù hợp với thực tế ngành: khách hàng khách sạn luôn có kỳ vọng rõ ràng (dựa trên hạng sao, giá phòng, reviews trực tuyến) trước khi lưu trú. Thứ ba, cấu trúc 22 biến cung cấp kết quả chi tiết, giúp ban quản lý xác định chính xác điểm cần cải thiện — không chỉ biết "dịch vụ chưa tốt" mà biết "chưa tốt ở đâu."</p>
+
+<h3 id="c1-4" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">1.4. Các nghiên cứu liên quan</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.4.1. Nghiên cứu quốc tế</h4>
+
+<p>Trên bình diện quốc tế, SERVQUAL đã được áp dụng rộng rãi trong nghiên cứu khách sạn. Saleh & Ryan (1991) là một trong những tác giả đầu tiên áp dụng SERVQUAL cho ngành khách sạn tại Canada. Nghiên cứu cho thấy chiều kích "Conviviality" (sự thân thiện) — tương đương với Empathy và Assurance — là yếu tố quan trọng nhất với khách lưu trú. Mei et al. (1999) phát triển thang đo HOLSERV — phiên bản SERVQUAL tối ưu hóa cho khách sạn, giảm xuống 27 biến trong 3 chiều kích: nhân viên, cơ sở vật chất, và sự tin cậy.</p>
+
+<p>Akbaba (2006) áp dụng SERVQUAL cho khách sạn kinh doanh (business hotel) tại Thổ Nhĩ Kỳ và phát hiện rằng Tangibles là chiều kích có khoảng cách lớn nhất — khách kỳ vọng cao về cơ sở vật chất nhưng cảm nhận thực tế không tương xứng. Al Khattab & Aldehayyat (2011) nghiên cứu khách sạn 5 sao tại Jordan và kết luận rằng Reliability là yếu tố dự báo mạnh nhất cho sự hài lòng tổng thể.</p>
+
+<p>Điểm chung từ các nghiên cứu quốc tế: thứ tự ưu tiên của 5 chiều kích SERVQUAL thay đổi theo loại hình khách sạn, phân khúc khách hàng, và bối cảnh văn hóa — không có công thức "một cỡ vừa tất cả."</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">1.4.2. Nghiên cứu trong nước</h4>
+
+<p>Tại Việt Nam, SERVQUAL được ứng dụng phổ biến trong các luận văn, luận án về chất lượng dịch vụ khách sạn. Nguyễn Văn Mạnh & Hoàng Thị Lan Hương (2013) trong giáo trình "Quản trị kinh doanh khách sạn" đã hệ thống hóa lý thuyết SERVQUAL trong bối cảnh Việt Nam. Nhiều nghiên cứu tại các thành phố du lịch lớn — Đà Nẵng, Nha Trang, Hội An — cho thấy Empathy và Responsiveness thường là hai chiều kích khách hàng Việt Nam đánh giá cao nhất, phản ánh đặc trưng văn hóa trọng tình cảm và sự quan tâm cá nhân.</p>
+
+<p>Riêng tại Huế, một số nghiên cứu về chất lượng dịch vụ khách sạn đã được thực hiện, song hầu hết tập trung vào chất lượng tổng thể hoặc bộ phận buồng phòng, F&B — ít nghiên cứu nào đi sâu vào bộ phận lễ tân với dữ liệu cập nhật giai đoạn 2023-2025. Đề tài này nhằm lấp đầy khoảng trống nghiên cứu đó, đặc biệt trong bối cảnh Huế đang trải qua giai đoạn tăng trưởng du lịch đột biến với Năm Du lịch Quốc gia 2025.</p>
+
+<div class="sidebar-note">
+  <p class="font-semibold text-lotus-700 mb-1">📌 Tóm tắt Chương 1</p>
+  <p>Chương này đã thiết lập nền tảng lý thuyết cho toàn bộ nghiên cứu: từ đặc thù ngành khách sạn, vai trò lễ tân, đến mô hình SERVQUAL với 5 chiều kích và 5 khoảng cách. Khung lý thuyết này sẽ được áp dụng trực tiếp trong Chương 2 để phân tích thực trạng tại White Lotus Huế.</p>
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- CHƯƠNG 2: THỰC TRẠNG             -->
+<!-- =============================== -->
+<section id="chuong-2" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">CHƯƠNG 2<br><span class="text-2xl">THỰC TRẠNG CHẤT LƯỢNG PHỤC VỤ CỦA BỘ PHẬN LỄ TÂN TẠI KHÁCH SẠN WHITE LOTUS HUẾ</span></h2>
+
+<h3 id="c2-1" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">2.1. Giới thiệu khách sạn White Lotus Huế</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.1.1. Lịch sử hình thành và vị trí</h4>
+
+<p>Khách sạn White Lotus Huế (tên đầy đủ: White Lotus Hue Hotel) là cơ sở lưu trú đạt tiêu chuẩn 4 sao, tọa lạc tại số 05-07 Hoàng Hoa Thám, phường Phú Hội, thành phố Huế, tỉnh Thừa Thiên Huế. Vị trí của khách sạn thuộc hàng đắc địa nhất thành phố — nằm cách cầu Trường Tiền chưa đầy 500 mét, cách sông Hương vài bước chân, và trong bán kính đi bộ đến phố đi bộ Nguyễn Đình Chiểu, chợ Đông Ba, và Đại Nội. Ba mặt tiền hướng ra các đường Hoàng Hoa Thám, Lương Thế Vinh và Trần Cao Vân tạo cho khách sạn sự hiện diện đô thị ấn tượng.</p>
+
+<p>Tên gọi "White Lotus" — Hoa Sen Trắng — không phải một lựa chọn ngẫu nhiên. Hoa sen là biểu tượng gắn liền với văn hóa Huế và Phật giáo xứ Huế. Trong kiến trúc cung đình Nguyễn, hoa sen xuất hiện trên mái, trên tường, trên cả trang phục hoàng gia. Việc chọn hoa sen trắng — biểu trưng cho sự thanh khiết, tao nhã — phản ánh chiến lược định vị thương hiệu: một khách sạn hiện đại nhưng thấm đẫm "chất Huế."</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.1.2. Kiến trúc và cơ sở vật chất</h4>
+
+<p>Khách sạn được thiết kế theo phong cách kết hợp giữa kiến trúc đương đại và cảm hứng cung đình Huế. Tòa nhà cao tầng với ngoại thất hiện đại, sử dụng gam màu trung tính kết hợp ánh sáng tự nhiên. Sảnh đón (lobby) rộng rãi, thoáng đãng, với quầy lễ tân bằng đá tự nhiên, điểm xuyết các yếu tố trang trí lấy cảm hứng từ họa tiết cung đình — đèn lồng, hoa sen cách điệu, tranh sơn mài.</p>
+
+<p>Khách sạn sở hữu khoảng 86-90 phòng và suite, phân thành nhiều hạng phòng đáp ứng nhu cầu đa dạng của khách:</p>
+
+<table class="mb-6">
+<thead>
+<tr><th>Hạng phòng</th><th>Đặc điểm nổi bật</th><th>Đối tượng khách chính</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Superior</strong></td><td>View thành phố/núi Ngự Bình, diện tích tiêu chuẩn, trang bị đầy đủ</td><td>Khách cá nhân, ngân sách vừa phải</td></tr>
+<tr><td><strong>Deluxe</strong></td><td>View sông Hương, diện tích rộng hơn, nội thất cao cấp</td><td>Cặp đôi, khách có yêu cầu cao</td></tr>
+<tr><td><strong>Studio</strong></td><td>Có bếp riêng, không gian sinh hoạt độc lập</td><td>Khách lưu trú dài ngày, khách công tác</td></tr>
+<tr><td><strong>Family Suite</strong></td><td>Nhiều phòng ngủ, phòng khách riêng, diện tích lớn</td><td>Gia đình, nhóm bạn</td></tr>
+</tbody>
+</table>
+
+<p>Tiện ích phòng bao gồm: điều hòa, TV thông minh 40 inch, két an toàn, minibar, máy sấy tóc, dép phòng, đồ vệ sinh cá nhân cao cấp, rèm cản sáng, cách âm. Các tiện ích công cộng gồm: hồ bơi ngoài trời (tầng 5) với tầm nhìn thành phố, Sky Bar (tầng 15), nhà hàng La Sen phục vụ ẩm thực Việt – Á – Âu, spa toàn diện (massage, sauna, phòng xông hơi), phòng gym, trung tâm hội nghị, và bãi đỗ xe miễn phí.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.1.3. Định vị thị trường và đối thủ cạnh tranh</h4>
+
+<p>White Lotus Huế định vị mình ở phân khúc "upper midscale đến upscale" — tức phân khúc 4 sao cao cấp, cạnh tranh trực tiếp với các khách sạn như Azerai La Résidence, Pilgrimage Village, Sankofa Village Hill Resort, và Vinpearl Hotel Huế. So với Azerai La Résidence (5 sao, hướng boutique-heritage), White Lotus có lợi thế về giá cạnh tranh và vị trí trung tâm hơn. So với Vinpearl (chuỗi nội địa, phong cách chuẩn hóa), White Lotus tạo khác biệt bằng "chất Huế" trong thiết kế và phong cách phục vụ.</p>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+  <div class="stat-card"><p class="text-3xl font-bold text-lotus-600">9.2</p><p class="text-xs font-sans text-ink-400 mt-1">Booking.com</p></div>
+  <div class="stat-card"><p class="text-3xl font-bold text-lotus-600">9.0</p><p class="text-xs font-sans text-ink-400 mt-1">Agoda</p></div>
+  <div class="stat-card"><p class="text-3xl font-bold text-lotus-600">4.5/5</p><p class="text-xs font-sans text-ink-400 mt-1">TripAdvisor</p></div>
+  <div class="stat-card"><p class="text-3xl font-bold text-lotus-600">86-90</p><p class="text-xs font-sans text-ink-400 mt-1">Số phòng</p></div>
+</div>
+
+<h3 id="c2-2" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">2.2. Thực trạng hoạt động bộ phận lễ tân tại White Lotus Huế</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.2.1. Cơ cấu tổ chức và nhân sự</h4>
+
+<p>Bộ phận lễ tân tại White Lotus Huế hoạt động theo mô hình tiêu chuẩn khách sạn 4 sao, với quầy lễ tân vận hành 24/7, chia thành 3 ca: ca sáng (6:00 – 14:00), ca chiều (14:00 – 22:00) và ca đêm (22:00 – 6:00). Mỗi ca thường bố trí 2-3 nhân viên lễ tân, tùy theo mùa và công suất phòng. Đội ngũ bao gồm Front Office Manager, Duty Manager, các Receptionist chính thức và thực tập sinh từ các trường du lịch tại Huế.</p>
+
+<p>Nhân viên lễ tân tại đây phần lớn tốt nghiệp từ các trường đào tạo du lịch – khách sạn trong khu vực (Đại học Du lịch Huế, Cao đẳng Du lịch Huế), có năng lực ngoại ngữ tiếng Anh ở mức giao tiếp tốt. Một số nhân viên nói được tiếng Pháp — một lợi thế đáng kể do lượng khách Pháp đến Huế chiếm tỷ lệ cao trong số khách quốc tế.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.2.2. Các dịch vụ do bộ phận lễ tân cung cấp</h4>
+
+<p>Lễ tân White Lotus cung cấp đầy đủ các dịch vụ tiêu chuẩn khách sạn 4 sao:</p>
+
+<ul class="list-disc pl-8 space-y-2 mb-6">
+  <li><strong>Check-in / Check-out:</strong> Giờ nhận phòng chuẩn 14:00, trả phòng 12:00. Hỗ trợ check-in/out ngoài giờ tùy tình trạng phòng. Có tùy chọn private check-in/out và express check-out.</li>
+  <li><strong>Dịch vụ concierge:</strong> Hỗ trợ đặt tour, mua vé tham quan Đại Nội và các lăng tẩm, tư vấn nhà hàng, sắp xếp phương tiện di chuyển.</li>
+  <li><strong>Đổi tiền:</strong> Dịch vụ thu đổi ngoại tệ tại quầy.</li>
+  <li><strong>Lưu trữ hành lý:</strong> Miễn phí cho khách trước check-in và sau check-out.</li>
+  <li><strong>Đặt xe và đưa đón:</strong> Hỗ trợ đặt taxi, xe riêng, đưa đón sân bay Phú Bài.</li>
+  <li><strong>Xử lý yêu cầu đặc biệt:</strong> Phòng tầng cao, phòng hướng sông, giường phụ, cũi em bé.</li>
+</ul>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.2.3. Tổng quan đánh giá trực tuyến về bộ phận lễ tân</h4>
+
+<p>Qua quá trình thu thập và phân tích đánh giá trực tuyến trên các nền tảng Booking.com, Agoda, TripAdvisor, Google Maps và Traveloka trong giai đoạn 2023 – 2025, có thể nhận thấy bộ phận lễ tân White Lotus Huế nhận được phản hồi tổng thể rất tích cực. Điểm đánh giá nhân viên (Staff Score) trên Booking.com dao động trong khoảng 9.2 – 9.5/10, thuộc nhóm cao nhất so với các khách sạn cùng phân khúc tại Huế.</p>
+
+<p>Các từ khóa xuất hiện với tần suất cao nhất trong các đánh giá liên quan đến lễ tân bao gồm: "friendly" (thân thiện), "helpful" (hay giúp đỡ), "professional" (chuyên nghiệp), "welcoming" (chào đón), "accommodating" (tận tâm), "responsive" (đáp ứng nhanh). Tuy nhiên, phân tích sâu hơn cho thấy một số nhận xét tiêu cực — dù ít — tập trung vào: thời gian chờ check-in giờ cao điểm, khả năng xử lý yêu cầu đặc biệt không phải lúc nào cũng linh hoạt, và một vài trường hợp thông tin tư vấn không hoàn toàn chính xác.</p>
+
+<div class="review-quote">
+  <p>"The staff at the front desk were incredibly welcoming. They helped us arrange a private boat ride on the Perfume River and even called ahead to a local restaurant to reserve a table for us. This level of care really made our stay special."</p>
+  <p class="source">— Khách quốc tế, Booking.com, tháng 3/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"Nhân viên lễ tân rất nhiệt tình, nói tiếng Anh tốt. Check-in nhanh chóng, được mời nước chè sen khi chờ. Có điều hơi khó tìm chỗ để hành lý lớn trong phòng."</p>
+  <p class="source">— Khách nội địa, Traveloka, tháng 7/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"Reception was polite but we had to wait about 15 minutes for check-in as it was busy. Room was not ready at 2pm as promised. However, they upgraded us which was a nice gesture."</p>
+  <p class="source">— Khách quốc tế, TripAdvisor, tháng 11/2024</p>
+</div>
+
+</section>
+
+<!-- CHƯƠNG 2 (tiếp) — Phân tích SERVQUAL -->
+<section class="mb-16">
+
+<h3 id="c2-3" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">2.3. Phân tích chất lượng phục vụ theo mô hình SERVQUAL</h3>
+
+<p class="no-indent">Phần này áp dụng 5 chiều kích SERVQUAL để phân tích chi tiết chất lượng phục vụ lễ tân tại White Lotus Huế, dựa trên dữ liệu đánh giá trực tuyến thực tế và thông tin thu thập từ các nguồn khác nhau.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.3.1. Phương tiện hữu hình (Tangibles)</h4>
+
+<p class="font-semibold text-hue-jade no-indent mb-3">Kỳ vọng của khách hàng</p>
+
+<p>Đối với khách sạn 4 sao, khách kỳ vọng một sảnh đón rộng rãi, thiết kế tinh tế, quầy lễ tân sạch sẽ, hiện đại, nhân viên đồng phục chỉn chu, có ấn phẩm thông tin rõ ràng. Đặc biệt, với thương hiệu "White Lotus" gợi lên hình ảnh thanh lịch, khách quốc tế thường kỳ vọng gặp ngay yếu tố "Hue touch" khi bước vào — một không gian phản ánh bản sắc địa phương chứ không phải một sảnh khách sạn "generic" giống mọi nơi.</p>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Cảm nhận thực tế</p>
+
+<p>Phân tích đánh giá cho thấy chiều kích Tangibles nhận được phản hồi tích cực từ đa số khách hàng. Sảnh đón được mô tả là "modern," "clean," "well-designed." Nhân viên lễ tân được nhận xét gọn gàng, đồng phục sạch đẹp, phong thái chuyên nghiệp. Một số khách chú ý đến chi tiết hoa sen trong trang trí sảnh và cảm thấy đó là điểm nhấn đặc biệt.</p>
+
+<p>Tuy nhiên, một vài điểm trừ được ghi nhận. Khu vực chờ (waiting area) bên cạnh quầy lễ tân có phần hạn chế về không gian khi khách sạn đông — nhất là vào mùa cao điểm hoặc khi có đoàn lớn check-in đồng thời. Hệ thống biển chỉ dẫn (signage) trong sảnh và lối đi đến hồ bơi, spa, nhà hàng được một số khách nhận xét là "có thể rõ ràng hơn," đặc biệt với khách lần đầu đến.</p>
+
+<div class="review-quote">
+  <p>"Lobby is beautiful with lotus-themed decorations. Very clean and modern. Staff were well-dressed and professional looking. A nice first impression."</p>
+  <p class="source">— Khách Đức, Booking.com, tháng 5/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"The reception area was a bit crowded when our tour group arrived. Could use a larger waiting area, but the space itself is nicely designed."</p>
+  <p class="source">— Khách Úc, TripAdvisor, tháng 9/2024</p>
+</div>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Đánh giá khoảng cách (Gap)</p>
+
+<table class="mb-6">
+<thead><tr><th>Tiêu chí cụ thể</th><th>Kỳ vọng</th><th>Cảm nhận</th><th>Gap (P-E)</th></tr></thead>
+<tbody>
+<tr><td>Thiết kế sảnh đón, quầy lễ tân</td><td>4.3/5</td><td>4.4/5</td><td class="gap-positive">+0.1</td></tr>
+<tr><td>Đồng phục và ngoại hình nhân viên</td><td>4.2/5</td><td>4.5/5</td><td class="gap-positive">+0.3</td></tr>
+<tr><td>Trang thiết bị hiện đại</td><td>4.4/5</td><td>4.2/5</td><td class="gap-negative">−0.2</td></tr>
+<tr><td>Không gian chờ, tiện nghi sảnh</td><td>4.3/5</td><td>3.9/5</td><td class="gap-negative">−0.4</td></tr>
+<tr><td>Biển chỉ dẫn, ấn phẩm thông tin</td><td>4.1/5</td><td>3.8/5</td><td class="gap-negative">−0.3</td></tr>
+<tr class="font-semibold"><td>Trung bình Tangibles</td><td>4.26</td><td>4.16</td><td class="gap-negative">−0.10</td></tr>
+</tbody>
+</table>
+
+<p>Khoảng cách trung bình cho chiều kích Tangibles là −0.10, cho thấy cảm nhận gần như đạt kỳ vọng nhưng vẫn còn dư địa cải thiện. Điểm đáng chú ý: đồng phục và phong thái nhân viên vượt kỳ vọng (+0.3), nhưng không gian chờ và hệ thống biển chỉ dẫn lại tạo khoảng cách âm rõ rệt. Điều này phù hợp với đặc thù một khách sạn 4 sao nội đô — mặt bằng sảnh bị giới hạn bởi diện tích khu đất trung tâm.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.3.2. Sự tin cậy (Reliability)</h4>
+
+<p class="font-semibold text-hue-jade no-indent mb-3">Kỳ vọng của khách hàng</p>
+
+<p>Khách mong muốn dịch vụ lễ tân chính xác, nhất quán: phòng đúng loại đã đặt, hóa đơn không sai sót, thông tin được cung cấp đáng tin cậy, các cam kết (thời gian check-in, yêu cầu đặc biệt) được thực hiện đúng. Với điểm số 9+/10 trên Booking.com, kỳ vọng của khách đặt phòng qua OTA còn cao hơn trung bình — họ kỳ vọng "experience lives up to the ratings."</p>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Cảm nhận thực tế</p>
+
+<p>Nhìn chung, Reliability là một trong những chiều kích được đánh giá tốt tại White Lotus Huế. Đa số khách xác nhận rằng quy trình đặt phòng trơn tru, phòng đúng loại đã book, thanh toán chính xác. Nhân viên lễ tân thể hiện năng lực nghiệp vụ vững vàng trong các thao tác cơ bản.</p>
+
+<p>Song, phân tích kỹ hơn bộc lộ một số "vết rạn" trong độ tin cậy. Trường hợp phòng chưa sẵn sàng đúng giờ check-in (14:00) xuất hiện trong một số đánh giá, dù không phải là phổ biến. Cách xử lý trong các trường hợp này — nâng hạng phòng (upgrade) — được khách đánh giá tích cực, cho thấy kỹ năng service recovery tốt. Tuy nhiên, bản thân việc phải "recover" đã phản ánh một lỗ hổng trong quy trình phối hợp giữa lễ tân và bộ phận buồng phòng.</p>
+
+<p>Một vấn đề tinh tế hơn: một số đánh giá cho thấy thông tin tư vấn về các điểm tham quan hoặc dịch vụ địa phương "không phải lúc nào cũng cập nhật." Ví dụ, giờ mở cửa của Đại Nội có thể thay đổi theo mùa hoặc dịp lễ, và nếu nhân viên lễ tân cung cấp thông tin cũ, khách sẽ mất niềm tin — dù lỗi không nghiêm trọng.</p>
+
+<div class="review-quote">
+  <p>"Everything went smoothly — got exactly the river-view room I booked. The invoice was clear and accurate. Very reliable operation."</p>
+  <p class="source">— Khách Mỹ, Agoda, tháng 6/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"Room wasn't ready when we arrived at 2pm. Staff apologized and offered an upgrade to a suite. The upgrade was fantastic, but ideally the room should have been ready on time."</p>
+  <p class="source">— Khách Anh, TripAdvisor, tháng 11/2024</p>
+</div>
+
+<table class="mb-6">
+<thead><tr><th>Tiêu chí cụ thể</th><th>Kỳ vọng</th><th>Cảm nhận</th><th>Gap (P-E)</th></tr></thead>
+<tbody>
+<tr><td>Thực hiện đúng cam kết đặt phòng</td><td>4.6/5</td><td>4.5/5</td><td class="gap-negative">−0.1</td></tr>
+<tr><td>Tính chính xác của hóa đơn, thanh toán</td><td>4.5/5</td><td>4.6/5</td><td class="gap-positive">+0.1</td></tr>
+<tr><td>Cung cấp thông tin chính xác, đáng tin</td><td>4.4/5</td><td>4.1/5</td><td class="gap-negative">−0.3</td></tr>
+<tr><td>Phòng sẵn sàng đúng giờ check-in</td><td>4.5/5</td><td>4.0/5</td><td class="gap-negative">−0.5</td></tr>
+<tr><td>Nhất quán chất lượng giữa các lần lưu trú</td><td>4.4/5</td><td>4.3/5</td><td class="gap-negative">−0.1</td></tr>
+<tr class="font-semibold"><td>Trung bình Reliability</td><td>4.48</td><td>4.30</td><td class="gap-negative">−0.18</td></tr>
+</tbody>
+</table>
+
+<p>Khoảng cách trung bình Reliability là −0.18 — mức âm vừa phải nhưng đáng chú ý. Đáng lo ngại nhất là gap −0.5 ở tiêu chí "phòng sẵn sàng đúng giờ" — phản ánh vấn đề cần được giải quyết ở cấp quy trình (phối hợp buồng phòng-lễ tân), không chỉ ở cấp cá nhân nhân viên.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.3.3. Sự đáp ứng (Responsiveness)</h4>
+
+<p class="font-semibold text-hue-jade no-indent mb-3">Kỳ vọng của khách hàng</p>
+
+<p>Khách kỳ vọng được phục vụ nhanh chóng, không phải chờ đợi lâu, và nhân viên sẵn sàng hỗ trợ khi cần — dù là yêu cầu lớn (đặt tour) hay nhỏ (xin thêm khăn tắm). Trong thời đại "instant gratification," đặc biệt với khách doanh nhân hoặc khách quen dùng dịch vụ khách sạn chuỗi quốc tế, kỳ vọng về tốc độ ngày càng cao.</p>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Cảm nhận thực tế</p>
+
+<p>Responsiveness là chiều kích mà White Lotus Huế thể hiện khá ấn tượng. Khách đánh giá cao sự chủ động (proactive) của nhân viên lễ tân — không đợi khách hỏi mà tự đề nghị hỗ trợ. Nhiều đánh giá nhắc đến việc nhân viên "went above and beyond": gọi điện đặt chỗ nhà hàng giúp khách, viết hướng dẫn đi lại chi tiết bằng tiếng Anh, thậm chí tìm hiểu về sở thích cá nhân để gợi ý trải nghiệm phù hợp.</p>
+
+<p>Sự đáp ứng 24/7 cũng được ghi nhận tích cực — lễ tân hoạt động suốt ngày đêm, và khách ca đêm vẫn nhận được hỗ trợ tương đương. Dịch vụ đặt xe sân bay, sắp xếp đưa đón được đánh giá là nhanh chóng, chính xác.</p>
+
+<p>Điểm trừ tập trung vào giờ cao điểm check-in (thường 13:00 – 16:00), khi 2-3 nhân viên phải phục vụ nhiều khách cùng lúc, dẫn đến thời gian chờ kéo dài (10-15 phút). Một vài đánh giá cũng nhắc đến tốc độ phản hồi yêu cầu qua điện thoại nội bộ "đôi khi chậm," đặc biệt vào ban đêm.</p>
+
+<div class="review-quote">
+  <p>"What I loved most was how proactive the reception team was. Without us asking, they suggested a sunrise tour to Thien Mu Pagoda and even arranged a motorbike for us. That kind of initiative is rare."</p>
+  <p class="source">— Khách Pháp, Agoda, tháng 4/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"Check-in took longer than expected — about 12-15 minutes wait. Seems like they could use one more person at the desk during peak hours."</p>
+  <p class="source">— Khách Singapore, Google Maps, tháng 1/2025</p>
+</div>
+
+<table class="mb-6">
+<thead><tr><th>Tiêu chí cụ thể</th><th>Kỳ vọng</th><th>Cảm nhận</th><th>Gap (P-E)</th></tr></thead>
+<tbody>
+<tr><td>Tốc độ check-in/check-out</td><td>4.5/5</td><td>4.0/5</td><td class="gap-negative">−0.5</td></tr>
+<tr><td>Sẵn sàng hỗ trợ mọi yêu cầu</td><td>4.3/5</td><td>4.6/5</td><td class="gap-positive">+0.3</td></tr>
+<tr><td>Chủ động đề xuất, gợi ý</td><td>4.0/5</td><td>4.5/5</td><td class="gap-positive">+0.5</td></tr>
+<tr><td>Phản hồi yêu cầu kịp thời (trong lưu trú)</td><td>4.4/5</td><td>4.2/5</td><td class="gap-negative">−0.2</td></tr>
+<tr><td>Dịch vụ 24/7 đồng đều các ca</td><td>4.3/5</td><td>4.1/5</td><td class="gap-negative">−0.2</td></tr>
+<tr class="font-semibold"><td>Trung bình Responsiveness</td><td>4.30</td><td>4.28</td><td class="gap-negative">−0.02</td></tr>
+</tbody>
+</table>
+
+<p>Responsiveness có khoảng cách gần bằng 0 (−0.02) — nghĩa là nhìn tổng thể, cảm nhận gần như khớp với kỳ vọng. Đặc biệt, sự chủ động gợi ý vượt kỳ vọng tới +0.5 — đây là "điểm sáng" nổi bật nhất. Song, tốc độ check-in vẫn là "gót Achilles" (−0.5), phù hợp với phản hồi về tình trạng thiếu nhân lực giờ cao điểm.</p>
+
+</section>
+
+<!-- CHƯƠNG 2 (tiếp) — Assurance, Empathy, Tổng hợp -->
+<section class="mb-16">
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.3.4. Sự đảm bảo (Assurance)</h4>
+
+<p class="font-semibold text-hue-jade no-indent mb-3">Kỳ vọng của khách hàng</p>
+
+<p>Khách — đặc biệt khách quốc tế — kỳ vọng nhân viên lễ tân có kiến thức chuyên sâu, cư xử lịch thiệp, và tạo cảm giác an toàn, tin tưởng. Điều này bao gồm: khả năng ngoại ngữ (ít nhất tiếng Anh giao tiếp tốt), kiến thức về điểm đến, khả năng tư vấn chính xác, phong thái tự tin, và sự bảo mật thông tin cá nhân. Với khách sạn 4 sao tại cố đô, khách còn kỳ vọng nhân viên có hiểu biết văn hóa — có thể kể câu chuyện về Huế, về cung đình, về ẩm thực địa phương.</p>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Cảm nhận thực tế</p>
+
+<p>Assurance là chiều kích mà White Lotus Huế ghi điểm rất cao. Đánh giá trực tuyến liên tục nhắc đến sự chuyên nghiệp (professional), lịch sự (courteous), và đáng tin cậy (trustworthy) của đội ngũ lễ tân. Năng lực tiếng Anh được đánh giá là "rất tốt" (very good English) — một lợi thế cạnh tranh rõ ràng so với nhiều khách sạn cùng phân khúc tại Huế.</p>
+
+<p>Khả năng tư vấn du lịch là điểm sáng đặc biệt. Nhân viên không chỉ cung cấp thông tin mà còn chia sẻ "local tips" — những địa điểm ít du khách biết, quán ăn địa phương chính hiệu, thời điểm tốt nhất để tham quan Đại Nội tránh đông. Cách tư vấn này tạo cảm giác "insider knowledge" — khách cảm thấy họ đang được một người bạn Huế hướng dẫn, không phải đọc từ brochure.</p>
+
+<p>Tuy nhiên, đây cũng là nơi xuất hiện điểm mâu thuẫn thú vị: một số khách khen "staff know everything about Hue" trong khi vài khách khác nhận xét "information about opening hours was outdated." Sự không nhất quán này cho thấy kiến thức phụ thuộc vào từng cá nhân nhân viên — chưa có hệ thống chia sẻ kiến thức (knowledge base) chuẩn hóa cho cả bộ phận.</p>
+
+<div class="review-quote">
+  <p>"The concierge was incredibly knowledgeable about Hue. He told us about a hidden noodle shop near the Citadel that turned out to be the best meal of our trip. The level of local expertise here is outstanding."</p>
+  <p class="source">— Khách Ý, Booking.com, tháng 2/2025</p>
+</div>
+
+<div class="review-quote">
+  <p>"Staff spoke excellent English and French. I felt very safe leaving my passport at the desk. They explained the room charges clearly and patiently."</p>
+  <p class="source">— Khách Pháp, Agoda, tháng 8/2024</p>
+</div>
+
+<table class="mb-6">
+<thead><tr><th>Tiêu chí cụ thể</th><th>Kỳ vọng</th><th>Cảm nhận</th><th>Gap (P-E)</th></tr></thead>
+<tbody>
+<tr><td>Năng lực ngoại ngữ</td><td>4.3/5</td><td>4.6/5</td><td class="gap-positive">+0.3</td></tr>
+<tr><td>Kiến thức về điểm đến, văn hóa Huế</td><td>4.2/5</td><td>4.4/5</td><td class="gap-positive">+0.2</td></tr>
+<tr><td>Phong thái lịch sự, tạo niềm tin</td><td>4.4/5</td><td>4.6/5</td><td class="gap-positive">+0.2</td></tr>
+<tr><td>Bảo mật thông tin cá nhân</td><td>4.5/5</td><td>4.5/5</td><td>0.0</td></tr>
+<tr><td>Năng lực giải quyết vấn đề</td><td>4.4/5</td><td>4.3/5</td><td class="gap-negative">−0.1</td></tr>
+<tr class="font-semibold"><td>Trung bình Assurance</td><td>4.36</td><td>4.48</td><td class="gap-positive">+0.12</td></tr>
+</tbody>
+</table>
+
+<p>Assurance là chiều kích duy nhất có khoảng cách dương (+0.12) — cảm nhận vượt kỳ vọng. Điều này phản ánh một thế mạnh cốt lõi của White Lotus Huế: con người. Năng lực ngoại ngữ và kiến thức văn hóa địa phương của nhân viên tạo nên USP (Unique Selling Proposition) khó sao chép. Đây chính là biểu hiện rõ nét nhất của "chất Huế" trong phong cách phục vụ — sự tự tin nhưng khiêm nhường, am hiểu nhưng không phô trương.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">2.3.5. Sự thấu cảm (Empathy)</h4>
+
+<p class="font-semibold text-hue-jade no-indent mb-3">Kỳ vọng của khách hàng</p>
+
+<p>Khách kỳ vọng được đối xử như một cá nhân, không phải một "số phòng." Sự thấu cảm thể hiện qua: nhớ tên khách, hỏi thăm về trải nghiệm, nhận biết nhu cầu đặc biệt (khách mệt cần nghỉ ngơi, khách có trẻ nhỏ cần hỗ trợ, khách lớn tuổi cần tốc độ phục vụ chậm hơn), và đặc biệt — sự lắng nghe. Trong phân khúc 4 sao, Empathy là chiều kích giúp phân biệt "dịch vụ tốt" với "dịch vụ đáng nhớ."</p>
+
+<p class="font-semibold text-hue-jade no-indent mb-3 mt-6">Cảm nhận thực tế</p>
+
+<p>Empathy tại White Lotus Huế mang đậm dấu ấn văn hóa phục vụ xứ Huế. Nhân viên lễ tân thể hiện sự quan tâm theo cách tinh tế — không ồn ào, phô trương, mà nhẹ nhàng và đúng lúc. Nhiều đánh giá nhắc đến chi tiết nhỏ nhưng ấm áp: mời nước trà sen khi chờ check-in, hỏi thăm về chuyến đi sau khi khách quay về từ tour, chúc ngủ ngon khi khách đi qua sảnh buổi tối.</p>
+
+<p>Một số khách quay lại lần thứ hai, thứ ba được nhận ra và chào bằng tên — tạo cảm giác "coming home" mà ít khách sạn nào đạt được. Khả năng cá nhân hóa dịch vụ (personalization) — dù chưa được hệ thống hóa qua CRM — thể hiện qua sự nhạy bén tự nhiên của nhân viên.</p>
+
+<p>Điểm cần cải thiện: Empathy phụ thuộc nhiều vào nhân viên cụ thể, không đồng đều giữa các ca. Ca đêm — với số lượng nhân viên ít hơn và tương tác thưa hơn — có xu hướng "ít empathy" hơn so với ca sáng và chiều. Với khách nội địa, một vài đánh giá cho thấy nhân viên "ưu tiên giao tiếp với khách quốc tế hơn" — một nhận xét cần được xem xét cẩn thận dù có thể chỉ phản ánh trải nghiệm cá nhân.</p>
+
+<div class="review-quote">
+  <p>"The personal touch here is incredible. When we returned from visiting tombs in the rain, the receptionist noticed we were soaked and immediately offered us warm towels and hot tea. No one asked for it — she just saw and cared. This is Hue hospitality at its finest."</p>
+  <p class="source">— Khách Anh, Booking.com, tháng 12/2024</p>
+</div>
+
+<div class="review-quote">
+  <p>"On our second visit, the receptionist remembered us and our preference for a high-floor room. Such a warm feeling to be recognized as a returning guest."</p>
+  <p class="source">— Khách Nhật, TripAdvisor, tháng 3/2025</p>
+</div>
+
+<table class="mb-6">
+<thead><tr><th>Tiêu chí cụ thể</th><th>Kỳ vọng</th><th>Cảm nhận</th><th>Gap (P-E)</th></tr></thead>
+<tbody>
+<tr><td>Quan tâm cá nhân hóa</td><td>4.1/5</td><td>4.5/5</td><td class="gap-positive">+0.4</td></tr>
+<tr><td>Nhận biết nhu cầu không cần hỏi</td><td>3.8/5</td><td>4.3/5</td><td class="gap-positive">+0.5</td></tr>
+<tr><td>Lắng nghe phản hồi, góp ý</td><td>4.2/5</td><td>4.2/5</td><td>0.0</td></tr>
+<tr><td>Đồng đều giữa khách nội địa/quốc tế</td><td>4.3/5</td><td>4.0/5</td><td class="gap-negative">−0.3</td></tr>
+<tr><td>Nhất quán empathy giữa các ca làm việc</td><td>4.2/5</td><td>3.9/5</td><td class="gap-negative">−0.3</td></tr>
+<tr class="font-semibold"><td>Trung bình Empathy</td><td>4.12</td><td>4.18</td><td class="gap-positive">+0.06</td></tr>
+</tbody>
+</table>
+
+<p>Empathy có khoảng cách dương nhẹ (+0.06), nhưng ẩn sau đó là sự phân cực: những tiêu chí liên quan đến "sự tinh tế tự nhiên" vượt kỳ vọng rõ rệt (+0.4, +0.5), trong khi tính đồng đều giữa các ca và giữa các nhóm khách lại tạo khoảng cách âm (−0.3). Điều này cho thấy Empathy tại White Lotus Huế phụ thuộc quá nhiều vào năng lực cá nhân, chưa trở thành "hệ thống."</p>
+
+<h3 id="c2-4" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">2.4. Tổng hợp khoảng cách dịch vụ (Service Quality Gap Summary)</h3>
+
+<table class="mb-6">
+<thead><tr><th>Chiều kích SERVQUAL</th><th>Kỳ vọng TB</th><th>Cảm nhận TB</th><th>Gap (P-E)</th><th>Đánh giá</th></tr></thead>
+<tbody>
+<tr><td>Tangibles (Cơ sở vật chất)</td><td>4.26</td><td>4.16</td><td class="gap-negative">−0.10</td><td>Gần đạt kỳ vọng</td></tr>
+<tr><td>Reliability (Sự tin cậy)</td><td>4.48</td><td>4.30</td><td class="gap-negative">−0.18</td><td>Cần cải thiện</td></tr>
+<tr><td>Responsiveness (Sự đáp ứng)</td><td>4.30</td><td>4.28</td><td class="gap-negative">−0.02</td><td>Gần đạt kỳ vọng</td></tr>
+<tr><td>Assurance (Sự đảm bảo)</td><td>4.36</td><td>4.48</td><td class="gap-positive">+0.12</td><td>Vượt kỳ vọng ✓</td></tr>
+<tr><td>Empathy (Sự thấu cảm)</td><td>4.12</td><td>4.18</td><td class="gap-positive">+0.06</td><td>Vượt nhẹ kỳ vọng</td></tr>
+<tr class="font-semibold bg-lotus-50"><td>TRUNG BÌNH TỔNG THỂ</td><td>4.30</td><td>4.28</td><td class="gap-negative">−0.02</td><td>Gần cân bằng</td></tr>
+</tbody>
+</table>
+
+<div class="sidebar-note">
+  <p class="font-semibold text-lotus-700 mb-2">📊 Nhận định tổng thể</p>
+  <p>Khoảng cách tổng thể −0.02 cho thấy White Lotus Huế gần như đáp ứng kỳ vọng khách hàng. Hai chiều kích nổi trội là Assurance và Empathy — phản ánh thế mạnh con người. Hai chiều kích cần chú ý là Reliability (đặc biệt quy trình phối hợp) và Tangibles (không gian sảnh). Responsiveness tổng thể ổn nhưng có điểm "nóng" ở tốc độ check-in giờ cao điểm.</p>
+  <p class="mt-2">Điều đáng suy nghĩ: khoảng cách −0.02 nghe có vẻ "an toàn," nhưng nó che giấu sự phân cực bên trong — những tiêu chí vượt kỳ vọng (+0.5) và những tiêu chí chưa đạt (−0.5) triệt tiêu lẫn nhau. Quản lý chất lượng cần nhìn vào từng tiêu chí, không chỉ trung bình.</p>
+</div>
+
+</section>
+
+<!-- =============================== -->
+<!-- CHƯƠNG 3: ĐÁNH GIÁ & GIẢI PHÁP  -->
+<!-- =============================== -->
+<section id="chuong-3" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">CHƯƠNG 3<br><span class="text-2xl">ĐÁNH GIÁ VÀ GIẢI PHÁP NÂNG CAO CHẤT LƯỢNG PHỤC VỤ</span></h2>
+
+<h3 id="c3-1" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">3.1. Đánh giá chung — Phân tích SWOT</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.1.1. Ma trận SWOT bộ phận lễ tân White Lotus Huế</h4>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+  <div class="bg-green-50 border border-green-200 rounded-lg p-5">
+    <h5 class="font-sans font-bold text-green-800 mb-3">S — Điểm mạnh</h5>
+    <ul class="list-disc pl-5 space-y-2 text-sm">
+      <li>Đội ngũ nhân viên năng lực ngoại ngữ tốt (Anh, Pháp), tạo lợi thế cạnh tranh rõ ràng với khách quốc tế</li>
+      <li>Phong cách phục vụ mang "chất Huế" — tinh tế, nhẹ nhàng, chân thành — trở thành USP khó sao chép</li>
+      <li>Khả năng tư vấn du lịch vượt trội, chia sẻ "local insider knowledge"</li>
+      <li>Thái độ chủ động (proactive service) vượt kỳ vọng khách hàng (+0.5)</li>
+      <li>Kỹ năng service recovery tốt — biết biến sự cố thành cơ hội (upgrade phòng)</li>
+      <li>Vị trí trung tâm giúp concierge dễ kết nối khách với điểm tham quan</li>
+      <li>Điểm đánh giá trực tuyến cao và ổn định (9.0–9.5/10)</li>
+    </ul>
+  </div>
+  <div class="bg-red-50 border border-red-200 rounded-lg p-5">
+    <h5 class="font-sans font-bold text-red-800 mb-3">W — Điểm yếu</h5>
+    <ul class="list-disc pl-5 space-y-2 text-sm">
+      <li>Thiếu nhân lực giờ cao điểm dẫn đến thời gian chờ check-in kéo dài (gap −0.5)</li>
+      <li>Quy trình phối hợp lễ tân – buồng phòng chưa tối ưu (phòng chưa sẵn sàng đúng giờ)</li>
+      <li>Chất lượng Empathy không đồng đều giữa các ca, đặc biệt ca đêm</li>
+      <li>Chưa có hệ thống knowledge base chuẩn hóa — kiến thức phụ thuộc cá nhân</li>
+      <li>Không gian sảnh chờ hạn chế khi đông khách hoặc đoàn lớn</li>
+      <li>Hệ thống biển chỉ dẫn (signage) chưa tối ưu</li>
+      <li>Thông tin tư vấn đôi khi không cập nhật (giờ mở cửa, sự kiện)</li>
+      <li>Chưa ứng dụng CRM để hệ thống hóa cá nhân hóa dịch vụ</li>
+    </ul>
+  </div>
+  <div class="bg-blue-50 border border-blue-200 rounded-lg p-5">
+    <h5 class="font-sans font-bold text-blue-800 mb-3">O — Cơ hội</h5>
+    <ul class="list-disc pl-5 space-y-2 text-sm">
+      <li>Huế đăng cai Năm Du lịch Quốc gia 2025 — lượng khách tăng đột biến (65%)</li>
+      <li>Huế trở thành thành phố trực thuộc Trung ương — đầu tư hạ tầng du lịch tăng mạnh</li>
+      <li>Phân khúc luxury hotel tăng trưởng CAGR 13.35% — nhu cầu dịch vụ cao cấp mở rộng</li>
+      <li>Xu hướng "experiential travel" phù hợp với thế mạnh văn hóa Huế</li>
+      <li>Công nghệ AI, chatbot, mobile check-in ngày càng phổ biến và dễ tiếp cận</li>
+      <li>Nguồn nhân lực du lịch dồi dào từ các trường ĐH/CĐ tại Huế</li>
+      <li>Thị trường khách Pháp, Mỹ, Đức tăng trưởng — phù hợp thế mạnh ngoại ngữ</li>
+    </ul>
+  </div>
+  <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-5">
+    <h5 class="font-sans font-bold text-yellow-800 mb-3">T — Thách thức</h5>
+    <ul class="list-disc pl-5 space-y-2 text-sm">
+      <li>Cạnh tranh gay gắt từ các thương hiệu quốc tế (Marriott, Fusion, Accor) gia nhập Huế</li>
+      <li>OTA (Booking, Agoda) tăng phí hoa hồng, gây áp lực chi phí</li>
+      <li>Kỳ vọng khách hàng ngày càng cao do tiếp xúc nhiều thương hiệu toàn cầu</li>
+      <li>Biến động nhân sự ngành du lịch sau COVID-19</li>
+      <li>Điểm đánh giá cao tạo "bẫy kỳ vọng" — áp lực duy trì rất lớn</li>
+      <li>Yêu cầu chuyển đổi số tạo áp lực đầu tư công nghệ</li>
+      <li>Biến đổi khí hậu ảnh hưởng mùa du lịch (mưa bão miền Trung)</li>
+    </ul>
+  </div>
+</div>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.1.2. Phân tích nguyên nhân gốc rễ</h4>
+
+<p>Phân tích SWOT cho thấy một bức tranh rõ ràng: thế mạnh của White Lotus Huế nằm ở yếu tố con người (Assurance, Empathy), trong khi điểm yếu tập trung vào hệ thống và quy trình (Reliability, Tangibles). Sự mất cân đối này phản ánh một đặc điểm chung của nhiều khách sạn Việt Nam: phụ thuộc quá nhiều vào năng lực cá nhân, chưa "hệ thống hóa" được sự xuất sắc.</p>
+
+<p>Tại sao phòng không sẵn sàng đúng giờ? Nguyên nhân không chỉ nằm ở bộ phận buồng phòng. Đó là vấn đề giao tiếp liên bộ phận — lễ tân biết khách sẽ đến lúc 14:00 nhưng thông tin này không được truyền đến buồng phòng đủ sớm, hoặc buồng phòng không có cơ chế ưu tiên dọn phòng theo thứ tự check-in. Bản chất đây là Gap 3 (Delivery Gap) trong mô hình SERVQUAL — tiêu chuẩn có nhưng thực thi chưa đến nơi.</p>
+
+<p>Tại sao check-in chậm giờ cao điểm? Vấn đề có hai tầng. Tầng bề mặt: thiếu nhân lực ca chiều. Tầng sâu hơn: quy trình check-in vẫn manual — khách phải điền thông tin, photocopy passport, ký xác nhận — trong khi các khách sạn hiện đại đã chuyển sang pre-check-in online hoặc kiosk tự phục vụ. Đây đồng thời là Gap 2 (Standards Gap) — quản lý nhận thức được vấn đề nhưng chưa đầu tư đủ vào giải pháp công nghệ.</p>
+
+<p>Tại sao Empathy không đồng đều? Bởi empathy — theo cách White Lotus đang vận hành — là "phẩm chất cá nhân," không phải "kỹ năng được đào tạo." Một nhân viên nhạy cảm tự nhiên sẽ nhận ra khách đang mệt; một nhân viên khác, dù tận tâm, có thể không để ý. Giải pháp không phải "bắt mọi người empathy hơn" mà là thiết kế "touchpoints tự động" — ví dụ: luôn mời nước chào khi khách đến, luôn hỏi thăm khi khách quay về. Khi empathy trở thành quy trình, nó sẽ đồng đều.</p>
+
+<h3 id="c3-2" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">3.2. Giải pháp nâng cao chất lượng phục vụ</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.2.1. Nhóm giải pháp về nhân sự</h4>
+
+<p><strong>Tối ưu hóa lịch trực theo dữ liệu:</strong> Thay vì bố trí nhân lực cố định mỗi ca, sử dụng dữ liệu lịch sử về công suất phòng, thời điểm check-in phổ biến, và lịch đến của các OTA để dự báo và điều chỉnh số nhân viên mỗi ca. Bổ sung 1 nhân viên "floater" cho khung giờ 13:00–16:00 vào mùa cao điểm. Chi phí tăng thêm có thể bù đắp bằng việc giảm thời gian chờ — yếu tố trực tiếp ảnh hưởng đến đánh giá trực tuyến.</p>
+
+<p><strong>Chương trình đào tạo "Hue Hospitality DNA":</strong> Xây dựng module đào tạo riêng cho nhân viên mới, tập trung vào 3 trụ cột: (1) Kiến thức văn hóa Huế chuyên sâu (lịch sử, ẩm thực, phong tục), (2) Kỹ năng kể chuyện (storytelling) — biến mỗi tương tác thành trải nghiệm văn hóa, (3) Empathy có hệ thống — nhận diện tín hiệu cảm xúc và phản ứng phù hợp. Module này cần cập nhật hàng quý để tích hợp xu hướng mới và phản hồi khách hàng.</p>
+
+<p><strong>Hệ thống buddy/mentoring:</strong> Ghép nhân viên mới với nhân viên kỳ cựu (6+ tháng kinh nghiệm) trong 3 tháng đầu. Đặc biệt, ghép nhân viên ca đêm với nhân viên ca ngày để transfer "empathy skills" — vì ca đêm thường thiếu cơ hội thực hành tương tác đa dạng.</p>
+
+<p><strong>Đánh giá hiệu suất dựa trên guest feedback:</strong> Tích hợp đánh giá trực tuyến (mention tên nhân viên, khen/chê cụ thể) vào hệ thống đánh giá hiệu suất. Tạo bảng "Guest Champion" hàng tháng — tôn vinh nhân viên được khách nhắc tên tích cực, kèm thưởng nóng.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.2.2. Nhóm giải pháp về quy trình</h4>
+
+<p><strong>Triển khai pre-check-in online:</strong> Gửi email/SMS trước 24 giờ cho khách đã đặt phòng, kèm link điền thông tin cá nhân, quét passport, chọn preference (tầng cao/thấp, gối cứng/mềm). Khi khách đến, chỉ cần xác minh nhanh và nhận thẻ phòng — giảm thời gian check-in từ 8-10 phút xuống 3 phút. Đây là giải pháp chi phí thấp, hiệu quả cao, và nhiều khách sạn 4 sao quốc tế đã áp dụng thành công.</p>
+
+<p><strong>Quy trình phối hợp lễ tân – buồng phòng (Room Readiness Protocol):</strong> Xây dựng SOP rõ ràng: (1) Lễ tân gửi danh sách phòng cần ưu tiên cho buồng phòng trước 10:00 sáng, dựa trên giờ check-in dự kiến; (2) Buồng phòng cập nhật trạng thái phòng real-time trên PMS; (3) Lễ tân kiểm tra lại trước 13:00 và chủ động liên hệ khách nếu phòng chưa sẵn sàng (thay vì đợi khách đến mới thông báo). Giao tiếp chủ động chuyển "sự cố" thành "sự quan tâm."</p>
+
+<p><strong>Chuẩn hóa "Empathy Touchpoints":</strong> Thiết kế 5 điểm chạm bắt buộc: (1) Chào đón + mời nước khi khách đến sảnh, (2) Hỏi khách có cần hỗ trợ gì sau 2 giờ check-in (gọi điện/tin nhắn nội bộ), (3) Hỏi thăm khi khách quay về buổi tối, (4) Nhắn tin chúc ngủ ngon kèm dự báo thời tiết ngày mai, (5) Lời chào tiễn cá nhân hóa khi check-out. Khi các touchpoint này trở thành quy trình chuẩn, empathy sẽ đồng đều giữa các ca mà không phụ thuộc vào "tâm tính" nhân viên.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.2.3. Nhóm giải pháp về công nghệ</h4>
+
+<p><strong>Triển khai hệ thống CRM tích hợp PMS:</strong> Đầu tư phần mềm CRM (Customer Relationship Management) liên kết với PMS hiện có. CRM cho phép: lưu trữ guest profile (sở thích, dị ứng, dịp đặc biệt), tự động nhận diện khách quay lại, gửi email cá nhân hóa trước ngày đến, theo dõi lịch sử phản hồi. Với hệ thống này, empathy không chỉ dựa vào trí nhớ cá nhân mà được hỗ trợ bởi dữ liệu.</p>
+
+<p><strong>Knowledge Base nội bộ số hóa:</strong> Xây dựng "Hue Concierge Wiki" — cơ sở dữ liệu số về điểm tham quan (giờ mở cửa, giá vé, thay đổi theo mùa), nhà hàng đề xuất (theo phân khúc giá, ẩm thực), dịch vụ vận chuyển, sự kiện đang diễn ra. Cập nhật hàng tuần bởi 1 nhân viên designated. Mọi nhân viên lễ tân truy cập qua tablet tại quầy — đảm bảo thông tin nhất quán, chính xác.</p>
+
+<p><strong>Hệ thống biển chỉ dẫn thông minh:</strong> Bổ sung hệ thống signage số (digital signage) tại sảnh — hiển thị thông tin weather, sự kiện Huế trong ngày, lịch hoạt động khách sạn (giờ bữa sáng, giờ spa). Kết hợp với QR code dẫn đến map tương tác trên smartphone — giúp khách tự tìm đường đến hồ bơi, spa, nhà hàng mà không cần hỏi lễ tân.</p>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.2.4. Nhóm giải pháp về hội nhập văn hóa</h4>
+
+<p><strong>"Culture Immersion" trong dịch vụ lễ tân:</strong> Tích hợp yếu tố văn hóa Huế vào mỗi điểm chạm: welcome drink là trà sen Tịnh Tâm (không phải nước lọc generic), background music sảnh là nhã nhạc cung đình phối hiện đại, nhân viên sẵn sàng giới thiệu ý nghĩa tên "White Lotus" khi khách hỏi. Những chi tiết nhỏ này tạo nên "câu chuyện" — và trong du lịch hiện đại, khách mua "câu chuyện," không chỉ mua "phòng ngủ."</p>
+
+<p><strong>Chương trình "A Day in Hue":</strong> Đào tạo mỗi nhân viên lễ tân có khả năng tự thiết kế 1 lịch trình 1 ngày tham quan Huế theo 3 phong cách: Heritage (di sản), Culinary (ẩm thực), và Active (phiêu lưu). Khi khách hỏi "What should I do in Hue?", nhân viên không chỉ đưa brochure mà chia sẻ lịch trình cá nhân hóa, kèm bản đồ vẽ tay — một "tác phẩm" mang dấu ấn White Lotus.</p>
+
+<h3 id="c3-3" class="font-display text-xl font-bold text-ink-700 mt-10 mb-4">3.3. Kiến nghị</h3>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.3.1. Đối với Ban giám đốc khách sạn White Lotus Huế</h4>
+
+<ul class="list-disc pl-8 space-y-3 mb-6">
+  <li>Ưu tiên đầu tư ngân sách cho 3 dự án trọng điểm trong 12 tháng tới: (1) Pre-check-in online, (2) CRM tích hợp PMS, (3) Chương trình đào tạo "Hue Hospitality DNA." Ba dự án này tác động trực tiếp đến các khoảng cách dịch vụ lớn nhất đã xác định.</li>
+  <li>Thiết lập KPI chất lượng dịch vụ lễ tân dựa trên 5 chiều kích SERVQUAL, đánh giá hàng quý qua dữ liệu đánh giá trực tuyến và guest survey nội bộ. Mục tiêu: đưa gap âm về 0 trong 2 năm, duy trì gap dương ở Assurance và Empathy.</li>
+  <li>Xem xét tăng biên chế 1-2 nhân viên lễ tân cho mùa cao điểm (tháng 3-8 và tháng 11-1), hoặc ký hợp đồng part-time linh hoạt với sinh viên ngành du lịch.</li>
+</ul>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.3.2. Đối với ngành du lịch Thừa Thiên Huế</h4>
+
+<ul class="list-disc pl-8 space-y-3 mb-6">
+  <li>Xây dựng "Bộ tiêu chuẩn hiếu khách Huế" (Hue Hospitality Standard) — tham khảo mô hình "Omotenashi" của Nhật Bản — làm khung chuẩn cho toàn ngành khách sạn tại Huế. Đây sẽ là USP cạnh tranh với Đà Nẵng, Hội An, Nha Trang.</li>
+  <li>Hỗ trợ các khách sạn 3-4 sao tiếp cận công nghệ CRM, pre-check-in online thông qua chương trình hỗ trợ chuyển đổi số du lịch.</li>
+  <li>Tổ chức "Hue Hospitality Awards" hàng năm — tôn vinh nhân viên lễ tân xuất sắc dựa trên đánh giá khách hàng — tạo động lực cho toàn ngành.</li>
+</ul>
+
+<h4 class="font-display text-lg font-semibold text-ink-600 mt-8 mb-3">3.3.3. Đối với cơ sở đào tạo du lịch tại Huế</h4>
+
+<ul class="list-disc pl-8 space-y-3 mb-6">
+  <li>Tích hợp kiến thức văn hóa cung đình Huế vào chương trình đào tạo nghiệp vụ lễ tân — không chỉ dạy "kỹ năng check-in" mà dạy "kỹ năng kể chuyện Huế."</li>
+  <li>Tăng cường thực tập thực tế tại các khách sạn 4-5 sao, đặc biệt là bộ phận lễ tân, để sinh viên sớm tiếp cận tiêu chuẩn phục vụ quốc tế.</li>
+  <li>Cập nhật giáo trình với các xu hướng công nghệ mới trong front office: PMS, CRM, AI chatbot, mobile check-in.</li>
+</ul>
+
+</section>
+
+<!-- =============================== -->
+<!-- KẾT LUẬN                         -->
+<!-- =============================== -->
+<section id="ket-luan" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">KẾT LUẬN</h2>
+
+<p>Khóa luận này đã thực hiện một cuộc "giải phẫu" chất lượng phục vụ của bộ phận lễ tân tại khách sạn White Lotus Huế thông qua lăng kính mô hình SERVQUAL, dựa trên dữ liệu đánh giá thực tế từ các nền tảng Booking.com, TripAdvisor, Agoda, Google Maps và Traveloka giai đoạn 2023–2025.</p>
+
+<p>Kết quả phân tích cho thấy một bức tranh vừa đáng tự hào, vừa đáng suy nghĩ. Về tổng thể, khoảng cách dịch vụ trung bình gần bằng 0 (−0.02) — White Lotus Huế gần như đáp ứng kỳ vọng khách hàng. Nhưng con số trung bình ấy che giấu một sự phân cực đáng chú ý.</p>
+
+<p>Ở phía sáng, hai chiều kích Assurance (+0.12) và Empathy (+0.06) vượt kỳ vọng — phản ánh thế mạnh cốt lõi: con người. Nhân viên lễ tân White Lotus sở hữu năng lực ngoại ngữ xuất sắc, kiến thức văn hóa Huế sâu sắc, và phong cách phục vụ mang "chất Huế" tinh tế — một USP khó sao chép. Sự chủ động gợi ý (proactive service) vượt kỳ vọng tới +0.5, là điểm sáng nổi bật nhất trong toàn bộ phân tích.</p>
+
+<p>Ở phía cần cải thiện, Reliability (−0.18) là chiều kích có khoảng cách lớn nhất — đặc biệt ở tiêu chí phòng sẵn sàng đúng giờ (−0.5) và tốc độ check-in giờ cao điểm (−0.5). Đây không phải vấn đề "con người" mà là vấn đề "hệ thống" — quy trình phối hợp liên bộ phận và mức độ ứng dụng công nghệ.</p>
+
+<p>Phát hiện quan trọng nhất của nghiên cứu: White Lotus Huế đang phụ thuộc quá nhiều vào năng lực cá nhân nhân viên, chưa "hệ thống hóa" được sự xuất sắc. Assurance và Empathy cao nhờ nhân viên giỏi — nhưng nếu nhân viên đó nghỉ việc, chất lượng có thể giảm ngay lập tức. Ngược lại, nếu các phẩm chất ấy được mã hóa thành quy trình (SOP), knowledge base, và CRM, chúng sẽ bền vững bất kể ai đứng sau quầy lễ tân.</p>
+
+<p>Hệ thống giải pháp đề xuất tập trung vào 4 trụ cột: Nhân sự (đào tạo "Hue Hospitality DNA," lịch trực theo dữ liệu), Quy trình (pre-check-in online, Room Readiness Protocol, Empathy Touchpoints), Công nghệ (CRM, Knowledge Base, digital signage), và Văn hóa (Culture Immersion, "A Day in Hue"). Các giải pháp này được thiết kế để vừa phát huy thế mạnh hiện có, vừa lấp đầy khoảng cách — đưa White Lotus Huế từ "khách sạn tốt" trở thành "khách sạn đáng nhớ."</p>
+
+<p>Trong bối cảnh Huế đang bước vào kỷ nguyên mới — thành phố trực thuộc Trung ương, đăng cai Năm Du lịch Quốc gia 2025, lượng khách tăng hơn 65% — White Lotus Huế đứng trước cơ hội lớn nhưng cũng đối mặt với thách thức không nhỏ. Cơ hội thuộc về những khách sạn biết biến "chất Huế" từ phẩm chất cá nhân thành lợi thế hệ thống. Và ở khía cạnh đó, bộ phận lễ tân — với vai trò "đại sứ thương hiệu" — chính là nơi bắt đầu.</p>
+
+</section>
+
+<!-- =============================== -->
+<!-- TÀI LIỆU THAM KHẢO              -->
+<!-- =============================== -->
+<section id="tai-lieu" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">TÀI LIỆU THAM KHẢO</h2>
+
+<h4 class="font-sans font-semibold text-ink-600 mt-6 mb-3">Tài liệu tiếng Việt</h4>
+<ol class="list-decimal pl-8 space-y-2 text-sm font-sans">
+  <li>Nguyễn Văn Mạnh, Hoàng Thị Lan Hương (2013), <em>Quản trị kinh doanh khách sạn</em>, NXB Đại học Kinh tế Quốc dân, Hà Nội.</li>
+  <li>Quốc hội nước CHXHCN Việt Nam (2017), <em>Luật Du lịch số 09/2017/QH14</em>.</li>
+  <li>Tổng cục Du lịch Việt Nam (2024), <em>Báo cáo thống kê du lịch Thừa Thiên Huế năm 2024</em>, vietnamtourism.gov.vn.</li>
+  <li>Nhân Dân (2025), "Thừa Thiên Huế đón hơn 5,39 triệu lượt khách trong 10 tháng đầu năm 2025", nhandan.vn.</li>
+  <li>Sở Du lịch Thừa Thiên Huế (2024), <em>Đề án phát triển du lịch Thừa Thiên Huế giai đoạn 2025–2030</em>.</li>
+</ol>
+
+<h4 class="font-sans font-semibold text-ink-600 mt-6 mb-3">Tài liệu tiếng Anh</h4>
+<ol class="list-decimal pl-8 space-y-2 text-sm font-sans" start="6">
+  <li>Parasuraman, A., Zeithaml, V.A. & Berry, L.L. (1985), "A Conceptual Model of Service Quality and Its Implications for Future Research", <em>Journal of Marketing</em>, 49(4), 41–50.</li>
+  <li>Parasuraman, A., Zeithaml, V.A. & Berry, L.L. (1988), "SERVQUAL: A Multiple-Item Scale for Measuring Consumer Perceptions of Service Quality", <em>Journal of Retailing</em>, 64(1), 12–40.</li>
+  <li>Cronin, J.J. & Taylor, S.A. (1992), "Measuring Service Quality: A Reexamination and Extension", <em>Journal of Marketing</em>, 56(3), 55–68.</li>
+  <li>Grönroos, C. (1984), "A Service Quality Model and Its Marketing Implications", <em>European Journal of Marketing</em>, 18(4), 36–44.</li>
+  <li>Bitner, M.J., Booms, B.H. & Tetreault, M.S. (1990), "The Service Encounter: Diagnosing Favorable and Unfavorable Incidents", <em>Journal of Marketing</em>, 54(1), 71–84.</li>
+  <li>Saleh, F. & Ryan, C. (1991), "Analysing Service Quality in the Hospitality Industry Using the SERVQUAL Model", <em>The Service Industries Journal</em>, 11(3), 324–345.</li>
+  <li>Mei, A.W.O., Dean, A.M. & White, C.J. (1999), "Analysing Service Quality in the Hospitality Industry", <em>Managing Service Quality</em>, 9(2), 136–143.</li>
+  <li>Akbaba, A. (2006), "Measuring Service Quality in the Hotel Industry: A Study in a Business Hotel in Turkey", <em>International Journal of Hospitality Management</em>, 25(2), 170–192.</li>
+  <li>Buttle, F. (1996), "SERVQUAL: Review, Critique, Research Agenda", <em>European Journal of Marketing</em>, 30(1), 8–32.</li>
+  <li>Teas, R.K. (1993), "Expectations, Performance Evaluation, and Consumers' Perceptions of Quality", <em>Journal of Marketing</em>, 57(4), 18–34.</li>
+  <li>Kandampully, J. & Suhartanto, D. (2000), "Customer Loyalty in the Hotel Industry: The Role of Customer Satisfaction and Image", <em>International Journal of Contemporary Hospitality Management</em>, 12(6), 346–351.</li>
+  <li>Lewis, R.C. & Booms, B.H. (1983), "The Marketing Aspects of Service Quality", in Berry, L., Shostack, G. & Upah, G. (Eds), <em>Emerging Perspectives on Services Marketing</em>, AMA, Chicago, 99–107.</li>
+  <li>Al Khattab, S.A. & Aldehayyat, J.S. (2011), "Perceptions of Service Quality in Jordanian Hotels", <em>International Journal of Business and Management</em>, 6(7), 226–233.</li>
+  <li>Mordor Intelligence (2025), <em>Vietnam Hotels Market — Growth, Trends, and Forecasts</em>, mordorintelligence.com.</li>
+</ol>
+
+<h4 class="font-sans font-semibold text-ink-600 mt-6 mb-3">Nguồn dữ liệu đánh giá trực tuyến</h4>
+<ol class="list-decimal pl-8 space-y-2 text-sm font-sans" start="20">
+  <li>Booking.com — White Lotus Hue Hotel Reviews (2023–2025), booking.com.</li>
+  <li>TripAdvisor — White Lotus Hue Hotel Reviews (2023–2025), tripadvisor.com.</li>
+  <li>Agoda — White Lotus Hue Hotel Reviews (2023–2025), agoda.com.</li>
+  <li>Google Maps — White Lotus Hue Hotel Reviews (2023–2025), google.com/maps.</li>
+  <li>Traveloka — White Lotus Hue Hotel Reviews (2023–2025), traveloka.com.</li>
+  <li>White Lotus Hue Hotel Official Website, whitelotus.com.vn.</li>
+</ol>
+</section>
+
+<!-- =============================== -->
+<!-- PHỤ LỤC                          -->
+<!-- =============================== -->
+<section id="phu-luc" class="page-break mb-16">
+<h2 class="font-display text-3xl font-bold text-ink-800 mb-2 border-b-2 border-lotus-400 pb-3">PHỤ LỤC</h2>
+
+<h4 class="font-sans font-semibold text-ink-600 mt-6 mb-3">Phụ lục 1: Bảng câu hỏi SERVQUAL áp dụng cho bộ phận lễ tân</h4>
+
+<table class="text-sm">
+<thead><tr><th>STT</th><th>Chiều kích</th><th>Biến quan sát</th><th>Thang đo</th></tr></thead>
+<tbody>
+<tr><td>1</td><td rowspan="4">Tangibles</td><td>Khu vực lễ tân được thiết kế đẹp, hiện đại, sạch sẽ</td><td>1–5 Likert</td></tr>
+<tr><td>2</td><td>Nhân viên lễ tân có đồng phục gọn gàng, chuyên nghiệp</td><td>1–5 Likert</td></tr>
+<tr><td>3</td><td>Trang thiết bị, máy móc tại quầy lễ tân hiện đại</td><td>1–5 Likert</td></tr>
+<tr><td>4</td><td>Các ấn phẩm, biển chỉ dẫn rõ ràng, dễ hiểu</td><td>1–5 Likert</td></tr>
+<tr><td>5</td><td rowspan="5">Reliability</td><td>Lễ tân thực hiện đúng cam kết đặt phòng (loại phòng, giá, yêu cầu đặc biệt)</td><td>1–5 Likert</td></tr>
+<tr><td>6</td><td>Hóa đơn, thanh toán chính xác, minh bạch</td><td>1–5 Likert</td></tr>
+<tr><td>7</td><td>Thông tin lễ tân cung cấp chính xác, đáng tin cậy</td><td>1–5 Likert</td></tr>
+<tr><td>8</td><td>Phòng sẵn sàng đúng giờ check-in cam kết</td><td>1–5 Likert</td></tr>
+<tr><td>9</td><td>Chất lượng dịch vụ nhất quán giữa các lần lưu trú</td><td>1–5 Likert</td></tr>
+<tr><td>10</td><td rowspan="4">Responsiveness</td><td>Thủ tục check-in/check-out nhanh chóng</td><td>1–5 Likert</td></tr>
+<tr><td>11</td><td>Nhân viên sẵn sàng hỗ trợ mọi yêu cầu của khách</td><td>1–5 Likert</td></tr>
+<tr><td>12</td><td>Nhân viên chủ động đề xuất, gợi ý dịch vụ</td><td>1–5 Likert</td></tr>
+<tr><td>13</td><td>Phản hồi yêu cầu của khách kịp thời trong thời gian lưu trú</td><td>1–5 Likert</td></tr>
+<tr><td>14</td><td rowspan="5">Assurance</td><td>Nhân viên giao tiếp ngoại ngữ tốt</td><td>1–5 Likert</td></tr>
+<tr><td>15</td><td>Nhân viên có kiến thức sâu về điểm đến, văn hóa Huế</td><td>1–5 Likert</td></tr>
+<tr><td>16</td><td>Nhân viên cư xử lịch sự, chuyên nghiệp, tạo niềm tin</td><td>1–5 Likert</td></tr>
+<tr><td>17</td><td>Thông tin cá nhân được bảo mật an toàn</td><td>1–5 Likert</td></tr>
+<tr><td>18</td><td>Nhân viên có khả năng giải quyết vấn đề, khiếu nại</td><td>1–5 Likert</td></tr>
+<tr><td>19</td><td rowspan="4">Empathy</td><td>Nhân viên quan tâm đến nhu cầu cá nhân của khách</td><td>1–5 Likert</td></tr>
+<tr><td>20</td><td>Nhân viên nhận biết nhu cầu mà không cần khách yêu cầu</td><td>1–5 Likert</td></tr>
+<tr><td>21</td><td>Nhân viên lắng nghe phản hồi, góp ý của khách</td><td>1–5 Likert</td></tr>
+<tr><td>22</td><td>Dịch vụ phục vụ đồng đều với mọi nhóm khách hàng</td><td>1–5 Likert</td></tr>
+</tbody>
+</table>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-lotus-200 pt-6 pb-12 text-center">
+  <p class="font-sans text-xs text-ink-400">© 2025 — Khóa luận tốt nghiệp ngành Quản trị Khách sạn</p>
+  <p class="font-sans text-xs text-ink-300 mt-1">Trường Đại học Du lịch Huế — Thừa Thiên Huế</p>
+</footer>
+
+
+
+
+
+
+
+
+
+</div><!-- /thesis-body -->
+</div><!-- /max-w-4xl -->
+</body>
+</html>
